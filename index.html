@@ -1,0 +1,382 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body><meta name="robots" content="noindex, nofollow">
+<script>
+window.claude = { use: function (name) { return Promise.resolve(name !== "db" ? null : { collection: function () { return {
+  onSnapshot: function (next, fail) {
+    fetch("data/days.json", { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (days) { next({ docs: days.map(function (d) { return { id: d.date, exists: true, data: function () { return d; } }; }),
+        metadata: { fromCache: false, hasPendingWrites: false } }); })
+      .catch(function () { if (fail) fail({ code: "unavailable", message: "fetch days.json" }); });
+    return function () {}; } }; } }); } };
+</script>
+<title>Daily Pitching</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: sổ cái theo ngày, mới nhất trên cùng; mỗi ý = storyboard bên trái, pitch 5 câu bên phải */
+:root {
+  --bg: #F1F2F5;
+  --surface: #FFFFFF;
+  --ink: #15171C;
+  --muted: #5A6072;
+  --line: #DADDE5;
+  --soft: #E8EAF0;
+  --focus: #1864AB;
+  --S: #C92A2A; --C: #1864AB; --A: #2B8A3E; --M: #862E9C; --P: #C2410C; --E: #0B7285; --R: #C2255C;
+  --font-display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", system-ui, sans-serif;
+  --font-body: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --on-letter: #FFFFFF;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0F1115; --surface: #171A21; --ink: #ECEEF3; --muted: #9AA1B2; --line: #2A2F3A; --soft: #232834; --focus: #74B4FF;
+    --S: #FF8787; --C: #74B4FF; --A: #69DB7C; --M: #DA77F2; --P: #FFA94D; --E: #66D9E8; --R: #F783AC;
+    --on-letter: #0F1115;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0F1115; --surface: #171A21; --ink: #ECEEF3; --muted: #9AA1B2; --line: #2A2F3A; --soft: #232834; --focus: #74B4FF;
+  --S: #FF8787; --C: #74B4FF; --A: #69DB7C; --M: #DA77F2; --P: #FFA94D; --E: #66D9E8; --R: #F783AC;
+  --on-letter: #0F1115;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 15px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 48px;
+}
+.wrap { max-width: 1080px; margin: 0 auto; }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+button, input { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* Đầu trang */
+.top { padding-block: 28px 18px; display: grid; gap: 14px; }
+.brand { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; }
+.brand h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(34px, 6vw, 52px); line-height: 1; letter-spacing: .01em; text-transform: uppercase; }
+.brand p { margin: 0; color: var(--muted); max-width: 62ch; }
+.stats { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.stats b { color: var(--ink); font-weight: 600; }
+
+/* Thanh lọc */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 10px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 auto; min-width: 0; }
+.chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 4px 11px 4px 5px; cursor: pointer; font-size: 13px; line-height: 1.4; }
+.chip[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.chip .n { color: var(--muted); font-variant-numeric: tabular-nums; }
+.chip.all { padding-left: 11px; }
+.search { flex: 0 1 240px; min-width: 0; border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 6px 14px; }
+.search::placeholder { color: var(--muted); }
+
+/* Chữ SCAMPER */
+.lt { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 6px; font-family: var(--font-display); font-weight: 700; font-size: 15px; line-height: 1; color: var(--on-letter); background: var(--c, var(--muted)); flex: none; }
+.lt[data-l="S"] { --c: var(--S); } .lt[data-l="C"] { --c: var(--C); } .lt[data-l="A"] { --c: var(--A); }
+.lt[data-l="M"] { --c: var(--M); } .lt[data-l="P"] { --c: var(--P); } .lt[data-l="E"] { --c: var(--E); } .lt[data-l="R"] { --c: var(--R); }
+
+/* Ngày */
+.days { display: grid; gap: 34px; padding-top: 24px; }
+.day { display: grid; gap: 14px; scroll-margin-top: 70px; }
+.day-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+.day-head h2 { font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 1.1; text-transform: uppercase; letter-spacing: .02em; }
+.day-head .date { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 14px; }
+.day-letters { display: inline-flex; gap: 4px; align-self: center; }
+.badge { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; border: 1px solid currentColor; border-radius: 4px; padding: 1px 6px; color: var(--P); align-self: center; }
+.day-meta { display: grid; gap: 2px; color: var(--muted); font-size: 13.5px; }
+.day-meta strong { color: var(--ink); font-weight: 600; }
+.day.gap { gap: 0; }
+.gap-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: var(--radius); color: var(--muted); font-size: 14px; }
+.gap-row b { font-family: var(--font-display); font-weight: 700; font-size: 18px; color: var(--ink); text-transform: uppercase; letter-spacing: .02em; }
+
+/* Ý tưởng */
+.ideas { display: grid; gap: 14px; }
+.idea { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; }
+.shot { display: block; padding: 0; border: 0; background: var(--soft); border-radius: 8px; overflow: hidden; cursor: zoom-in; aspect-ratio: 2 / 3; width: 100%; max-width: 100%; }
+.shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.shot.none { display: grid; place-items: center; cursor: default; color: var(--muted); font-size: 13px; text-align: center; padding: 12px; }
+.body { display: grid; gap: 10px; align-content: start; min-width: 0; }
+.title-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.title-row h3 { font-family: var(--font-display); font-weight: 700; font-size: 30px; line-height: 1; text-transform: uppercase; letter-spacing: .01em; }
+.genre { color: var(--muted); font-size: 13.5px; }
+.lines { display: grid; gap: 8px; margin: 0; }
+.line { display: grid; grid-template-columns: 82px minmax(0, 1fr); gap: 10px; }
+.line dt { font-size: 11px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); padding-top: 4px; }
+.line dd { margin: 0; max-width: 68ch; }
+.line.usp dt { color: var(--ink); }
+.foot { color: var(--muted); font-size: 12.5px; font-style: italic; }
+.meta-row { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; padding-top: 6px; border-top: 1px solid var(--soft); }
+.scores { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.score { display: grid; grid-template-columns: auto 64px auto; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.score .track { position: relative; height: 6px; border-radius: 3px; background: var(--soft); overflow: hidden; }
+.score .fill { position: absolute; inset: 0 auto 0 0; border-radius: 3px; background: var(--ink); }
+.score b { color: var(--ink); font-weight: 600; min-width: 2ch; }
+.src { color: var(--muted); font-size: 12.5px; }
+.src b { color: var(--ink); font-weight: 500; }
+
+/* Trạng thái */
+.status { padding: 28px 18px; border: 1px dashed var(--line); border-radius: var(--radius); color: var(--muted); text-align: center; }
+.status strong { display: block; color: var(--ink); font-size: 16px; margin-bottom: 4px; }
+.note { margin-top: 10px; font-size: 13px; color: var(--muted); }
+
+/* Xem ảnh lớn */
+.lb { position: fixed; inset: 0; z-index: 20; background: rgba(8, 10, 14, .88); display: grid; place-items: center;
+      padding: calc(env(safe-area-inset-top, 0px) + 16px) max(16px, env(safe-area-inset-right, 0px)) calc(env(safe-area-inset-bottom, 0px) + 16px) max(16px, env(safe-area-inset-left, 0px)); }
+.lb img { max-width: 100%; max-height: 100%; border-radius: 8px; }
+.lb button { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 12px); right: max(12px, env(safe-area-inset-right, 0px)); background: #fff; color: #111; border: 0; border-radius: 999px; padding: 6px 14px; font-weight: 600; cursor: pointer; }
+
+@media (max-width: 720px) {
+  .idea { grid-template-columns: minmax(0, 1fr); }
+  .shot { max-width: 420px; }
+  .line { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .line dt { padding-top: 0; }
+  .search { flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .shot img { transition: transform .25s ease; }
+  .shot:hover img { transform: scale(1.02); }
+}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>Daily Pitching</h1>
+      <p>Mỗi sáng 3 ý tưởng game mobile, mỗi ý một chữ SCAMPER bốc ngẫu nhiên, chỉ ý được Fable chấm đạt mới lên đây. Ngày lỡ được bù khi Claude mở lại.</p>
+    </div>
+    <div class="stats" id="stats" aria-live="polite"></div>
+  </header>
+
+  <div class="bar" role="toolbar" aria-label="Lọc ý tưởng">
+    <div class="chips" id="chips"></div>
+    <input class="search" id="q" type="search" placeholder="Tìm tên game, đối thủ, cơ chế…" aria-label="Tìm ý tưởng">
+  </div>
+
+  <main class="days" id="days">
+    <div class="status"><strong>Đang tải ý tưởng…</strong>Danh sách ngày sẽ hiện ở đây, mới nhất ở trên cùng.</div>
+  </main>
+</div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Storyboard cỡ lớn">
+  <img id="lbimg" alt="">
+  <button type="button" id="lbclose">Đóng</button>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var START = "2026-11-13";
+  var LETTERS = ["S", "C", "A", "M", "P", "E", "R"];
+  var LETTER_VI = { S: "Thay thế", C: "Kết hợp", A: "Vận dụng", M: "Điều chỉnh", P: "Dùng cho việc khác", E: "Loại bỏ", R: "Đảo ngược" };
+  var WD = ["Chủ Nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy"];
+  var SCORE = [["pain", "Nỗi đau"], ["usp", "USP"], ["wow", "Wow"], ["build_now", "Làm ngay"]];
+
+  var state = { days: [], loaded: false, error: "", letter: "", q: "" };
+  var $ = function (id) { return document.getElementById(id); };
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function inline(s) {
+    var h = esc(s);
+    h = h.replace(/\*\*(\S(?:.*?\S)?)\*\*/g, "<strong>$1</strong>");
+    h = h.replace(/(^|[^\p{L}\p{N}_])_(\S(?:.*?\S)?)_(?![\p{L}\p{N}_])/gu, "$1<em>$2</em>");
+    return h;
+  }
+  function ymd(d) { return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  function parse(s) { var p = s.split("-").map(Number); return new Date(p[0], p[1] - 1, p[2]); }
+  function addDays(s, n) { var d = parse(s); d.setDate(d.getDate() + n); return ymd(d); }
+  function dmy(s) { var p = s.split("-"); return p[2] + "/" + p[1] + "/" + p[0]; }
+  function wd(s) { return WD[parse(s).getDay()]; }
+  function letterTag(l) { var k = LETTERS.indexOf(l) >= 0 ? l : ""; return '<span class="lt" data-l="' + k + '" title="' + esc(k ? k + " · " + LETTER_VI[k] : "") + '">' + esc(l || "?") + "</span>"; }
+  function imgSrc(idea) {
+    var u = idea.image_url;
+    if (typeof u === "string" && (u.indexOf("https://") === 0 || u.indexOf("/_blob/") === 0 || /^(runs|images)\/[\w\-\/.]+\.jpg$/.test(u))) return u;
+    if (typeof idea.image_id === "string" && idea.image_id) return "/_blob/" + encodeURIComponent(idea.image_id);
+    return "";
+  }
+
+  function parseCaption(cap) {
+    var out = [];
+    String(cap || "").split("\n").forEach(function (raw, i) {
+      var line = raw.trim();
+      if (!line || (i === 0 && /^\*\*#/.test(line))) return;
+      var m = line.match(/^\*\*([^*]+?):\*\*\s*(.*)$/);
+      if (m) { out.push({ label: m[1], text: m[2] }); return; }
+      if (/^_.*_$/.test(line)) { out.push({ foot: line.slice(1, -1) }); return; }
+      out.push({ text: line });
+    });
+    return out;
+  }
+
+  function matches(idea) {
+    if (state.letter && idea.letter !== state.letter) return false;
+    if (!state.q) return true;
+    var hay = [idea.title, idea.genre, idea.source_game, idea.caption].join(" ").toLowerCase();
+    return hay.indexOf(state.q) >= 0;
+  }
+
+  function renderIdea(idea) {
+    var src = imgSrc(idea);
+    var shot = src
+      ? '<button type="button" class="shot" data-src="' + esc(src) + '" aria-label="Xem storyboard ' + esc(idea.title) + ' cỡ lớn"><img loading="lazy" src="' + esc(src) + '" alt="Storyboard cách chơi ' + esc(idea.title) + '"></button>'
+      : '<div class="shot none">Chưa có ảnh storyboard</div>';
+    var lines = parseCaption(idea.caption);
+    var dl = "", foot = "";
+    lines.forEach(function (l) {
+      if (l.foot != null) { foot = '<div class="foot">' + inline(l.foot) + "</div>"; return; }
+      var label = l.label || "";
+      var cls = /^usp$/i.test(label) ? " usp" : "";
+      dl += '<div class="line' + cls + '"><dt>' + esc(label) + "</dt><dd>" + inline(l.text) + "</dd></div>";
+    });
+    var sc = idea.scores || {};
+    var scores = SCORE.map(function (s) {
+      var v = Number(sc[s[0]]);
+      if (!isFinite(v)) return "";
+      var pct = Math.max(0, Math.min(10, v)) * 10;
+      return '<div class="score" title="' + esc(s[1]) + ": " + v + '/10"><span>' + esc(s[1]) + '</span><span class="track"><span class="fill" style="width:' + pct + '%"></span></span><b>' + v + "</b></div>";
+    }).join("");
+    return '<article class="idea">' + shot +
+      '<div class="body"><div class="title-row">' + letterTag(idea.letter) + "<h3>" + esc(idea.title) + "</h3></div>" +
+      (idea.genre ? '<div class="genre">' + esc(idea.genre) + "</div>" : "") +
+      '<dl class="lines">' + dl + "</dl>" + foot +
+      '<div class="meta-row"><div class="scores">' + scores + "</div>" +
+      (idea.source_game ? '<div class="src">Game gốc: <b>' + esc(idea.source_game) + "</b></div>" : "") +
+      "</div></div></article>";
+  }
+
+  function render() {
+    var root = $("days");
+    var byDate = {};
+    state.days.forEach(function (d) { if (d && typeof d.date === "string") byDate[d.date] = d; });
+    var today = ymd(new Date());
+    var all = Object.keys(byDate);
+    var totalIdeas = 0, counts = {};
+    all.forEach(function (k) { (byDate[k].ideas || []).forEach(function (i) { totalIdeas++; counts[i.letter] = (counts[i.letter] || 0) + 1; }); });
+
+    // Thống kê + chip lọc
+    var missing = 0;
+    for (var d0 = START; d0 < today; d0 = addDays(d0, 1)) if (!byDate[d0]) missing++;
+    $("stats").innerHTML = state.loaded
+      ? "<span><b>" + totalIdeas + "</b> ý tưởng</span><span><b>" + all.length + "</b> ngày có ý</span>" +
+        (missing ? "<span><b>" + missing + "</b> ngày chờ bù</span>" : "") + "<span>Từ " + dmy(START) + "</span>"
+      : "";
+    var chips = '<button type="button" class="chip all" data-letter="" aria-pressed="' + (!state.letter) + '">Tất cả <span class="n">' + totalIdeas + "</span></button>";
+    LETTERS.forEach(function (l) {
+      chips += '<button type="button" class="chip" data-letter="' + l + '" aria-pressed="' + (state.letter === l) + '">' + letterTag(l) + esc(LETTER_VI[l]) + ' <span class="n">' + (counts[l] || 0) + "</span></button>";
+    });
+    $("chips").innerHTML = chips;
+
+    if (!state.loaded) {
+      if (state.error) root.innerHTML = '<div class="status"><strong>Chưa đọc được dữ liệu</strong>' + esc(state.error) + "</div>";
+      return;
+    }
+    if (!all.length) {
+      root.innerHTML = '<div class="status"><strong>Chưa có ngày nào</strong>Mỗi sáng sau khi gửi Telegram, Claude thêm 3 ý tưởng của ngày đó vào đây.</div>';
+      return;
+    }
+
+    var filtering = !!(state.letter || state.q);
+    var dates = [];
+    var first = all.reduce(function (a, b) { return a < b ? a : b; }, START);
+    for (var d = today; d >= first; d = addDays(d, -1)) dates.push(d);
+    all.forEach(function (k) { if (dates.indexOf(k) < 0) dates.push(k); });
+    dates.sort().reverse();
+
+    var html = "", shown = 0;
+    dates.forEach(function (date) {
+      var doc = byDate[date];
+      if (!doc) {
+        if (filtering) return;
+        var msg = date === today ? "Đang chuẩn bị. Tin thường tới khoảng 8h." : "Chưa có. Claude sẽ bù ngày này khi được mở.";
+        html += '<section class="day gap" id="d' + date.replace(/-/g, "") + '"><div class="gap-row"><b>' + esc(wd(date)) + "</b><span>" + dmy(date) + "</span><span>" + esc(msg) + "</span></div></section>";
+        return;
+      }
+      var ideas = (doc.ideas || []).slice().sort(function (a, b) { return (a.n || 0) - (b.n || 0); }).filter(matches);
+      if (filtering && !ideas.length) return;
+      shown += ideas.length;
+      var letters = (doc.letters || []).map(letterTag).join("");
+      var meta = "";
+      if (doc.pick) meta += "<div><strong>Fable chọn:</strong> " + inline(doc.pick) + "</div>";
+      (doc.notes || []).forEach(function (n) { meta += "<div>" + inline(n) + "</div>"; });
+      if (!(doc.ideas || []).length) meta += "<div>Không ý nào qua Fable ngày này.</div>";
+      html += '<section class="day" id="d' + date.replace(/-/g, "") + '">' +
+        '<div class="day-head"><h2>' + esc(doc.weekday_vi || wd(date)) + '</h2><span class="date">' + dmy(date) + "</span>" +
+        '<span class="day-letters" aria-label="Chữ SCAMPER đã bốc">' + letters + "</span>" +
+        (doc.status === "backfilled" ? '<span class="badge">Bù</span>' : "") + "</div>" +
+        (meta ? '<div class="day-meta">' + meta + "</div>" : "") +
+        '<div class="ideas">' + ideas.map(renderIdea).join("") + "</div></section>";
+    });
+    if (filtering && !shown) html = '<div class="status"><strong>Không có ý nào khớp</strong>Bỏ bớt bộ lọc hoặc đổi từ khoá tìm kiếm.</div>';
+    root.innerHTML = html;
+  }
+
+  // Lọc
+  $("chips").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-letter]");
+    if (!b) return;
+    state.letter = b.getAttribute("data-letter");
+    render();
+  });
+  var qTimer = null;
+  $("q").addEventListener("input", function (e) {
+    clearTimeout(qTimer);
+    var v = e.target.value;
+    qTimer = setTimeout(function () { state.q = v.trim().toLowerCase(); render(); }, 150);
+  });
+
+  // Ảnh lớn
+  var lb = $("lb"), lbimg = $("lbimg"), lastFocus = null;
+  function closeLb() { lb.hidden = true; lbimg.removeAttribute("src"); if (lastFocus) lastFocus.focus(); }
+  $("days").addEventListener("click", function (e) {
+    var b = e.target.closest(".shot[data-src]");
+    if (!b) return;
+    lastFocus = b;
+    lbimg.src = b.getAttribute("data-src");
+    lbimg.alt = b.querySelector("img") ? b.querySelector("img").alt : "";
+    lb.hidden = false;
+    $("lbclose").focus();
+  });
+  lb.addEventListener("click", function (e) { if (e.target === lb || e.target.id === "lbclose") closeLb(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !lb.hidden) closeLb(); });
+
+  render();
+
+  // Dữ liệu
+  var timer = setTimeout(function () {
+    if (!state.loaded) { state.error = "Kho dữ liệu chưa trả lời. Kiểm tra mạng rồi tải lại trang."; render(); }
+  }, 10000);
+  Promise.resolve(window.claude && window.claude.use ? window.claude.use("db") : null).then(function (db) {
+    if (!db) {
+      clearTimeout(timer);
+      state.error = "Trang cần mở trên claude.ai khi đã đăng nhập để đọc danh sách ý tưởng.";
+      render();
+      return;
+    }
+    db.collection("days").onSnapshot(function (snap) {
+      state.days = snap.docs.filter(function (d) { return d.exists; }).map(function (d) { return d.data(); });
+      state.loaded = true;
+      state.error = "";
+      if (!snap.metadata.fromCache) clearTimeout(timer);
+      render();
+    }, function (err) {
+      clearTimeout(timer);
+      if (!state.loaded) { state.error = "Không đọc được dữ liệu (" + (err && err.code) + ")."; render(); }
+    });
+  }, function () {
+    clearTimeout(timer);
+    state.error = "Không mở được kho dữ liệu của trang.";
+    render();
+  });
+})();
+</script>
+</body></html>

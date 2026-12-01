@@ -1,0 +1,806 @@
+[
+ {
+  "date": "2026-12-01",
+  "weekday_vi": "Thứ Ba",
+  "letters": [
+   "S",
+   "A",
+   "R"
+  ],
+  "status": "sent",
+  "pick": "**#2 Khiên Ngón Tay** — đạn của trùm thành sức mạnh, xoá lý do mua nâng cấp",
+  "notes": [
+   "Chữ A: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "S",
+    "title": "SƠN CHẢY",
+    "genre": "Tô màu theo số",
+    "source_game": "Happy Color / Color by Number (Wildlife)",
+    "hook": "Tô màu theo số mà không tô từng ô: đổ một giọt, sơn tự chảy qua mọi chỗ đã tô, nên màu nào tô trước quyết định giọt sau chảy được bao xa.",
+    "caption": "**#1 · SƠN CHẢY** — Tô màu theo số\n**Nỗi đau:** Người tô Happy Color tô gần xong thì sót vài ô chưa tô, hết bóng đèn gợi ý là phải xem quảng cáo, kể cả khi đã mua gói bỏ quảng cáo, còn không thì zoom mò khắp tranh.\n**Là gì:** Tô màu theo số mà không tô từng ô: đổ một giọt, sơn tự chảy qua mọi chỗ đã tô, nên màu nào tô trước quyết định giọt sau chảy được bao xa.\n**Cách chơi:** Chọn màu số 17 rồi chạm một ô; sơn loang sang mọi ô số 17 liền nó, chảy tiếp xuyên qua những ô đã tô và dừng ở ô chưa tô của số khác. Tô bầu trời trước thì một giọt màu mây chảy một mạch qua cả bầu trời; tô sai thứ tự thì tốn thêm giọt và mất sao.\n**USP:** Happy Color và Color by Number của Wildlife chữa chuyện tìm ô bằng bóng đèn, bom, xô sơn gắn quảng cáo, gói bỏ quảng cáo của Happy Color còn ghi rõ giữ quảng cáo gợi ý; ở đây tô cả vùng là mặc định và thứ tự đổ màu là câu đố, thứ họ khó thêm vì nó xoá luôn lý do bấm bóng đèn.\n_S: Happy Color → chạm từng ô thành sơn tự chảy · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-01/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "R",
+    "title": "KHIÊN NGÓN TAY",
+    "genre": "Shoot 'em up",
+    "source_game": "Galaxy Attack: Alien Shooter",
+    "hook": "Shmup lật vai: tàu tự bay tự bắn, bạn không né đạn mà dùng ngón tay làm khiên đi hứng đạn, nên sức mạnh đến từ chính đạn của địch chứ không từ cửa hàng.",
+    "caption": "**#2 · KHIÊN NGÓN TAY** — Shoot 'em up\n**Nỗi đau:** Người chơi Galaxy Attack lên tới màn cao thì tàu không đủ mạnh để qua, muốn đi tiếp phải nạp tiền nâng sức mạnh tàu hoặc cày hàng tháng trời.\n**Là gì:** Shmup lật vai: tàu tự bay tự bắn, bạn không né đạn mà dùng ngón tay làm khiên đi hứng đạn, nên sức mạnh đến từ chính đạn của địch chứ không từ cửa hàng.\n**Cách chơi:** Đặt ngón tay vào màn đạn đang đổ về tàu; vòng sáng to bằng đồng xu quanh ngón nuốt mọi viên chạm vào, viên nào lọt qua trúng tàu là mất máu. Nhấc tay là toàn bộ đạn vừa hứng bắn ngược về địch, nhưng giữ quá lâu thì khiên quá nhiệt và vỡ, còn nhả sớm thì chùm bắn trả yếu.\n**USP:** Galaxy Attack bán sức mạnh tàu để vượt màn, Rise Up cho ngón tay làm khiên nhưng chỉ gạt vật cản ra; ở đây khiên nuốt đạn rồi bắn trả, sức mạnh đến từ chính màn đạn của trùm, thứ Galaxy Attack khó thêm vì nó xoá luôn lý do mua nâng cấp.\n_R: Galaxy Attack → né đạn thành hứng đạn · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-01/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "weekday_vi": "Thứ Hai",
+  "letters": [
+   "C",
+   "P",
+   "A"
+  ],
+  "status": "sent",
+  "pick": "**#1 SƠN TRẬN** — survivor-like càng mạnh màn hình càng sạch, rủi ro dựng thấp nhất",
+  "notes": [
+   "Chữ A: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "C",
+    "title": "SƠN TRẬN",
+    "genre": "Survivor-like tô sàn",
+    "source_game": "Vampire Survivors / Survivor.io",
+    "hook": "Survivor-like mà càng mạnh màn hình càng sạch: vũ khí không bắn hạt sáng, nó quét sơn xuống sàn, quái giẫm lên màu của bạn là tan.",
+    "caption": "**#1 · SƠN TRẬN** — Survivor-like tô sàn\n**Nỗi đau:** Người chơi Vampire Survivors tới khoảng phút 20 thì quái, số sát thương và hiệu ứng vũ khí phủ kín màn hình, mất dấu nhân vật của mình và phải lên diễn đàn xin nút ẩn hiệu ứng.\n**Là gì:** Survivor-like mà càng mạnh màn hình càng sạch: vũ khí không bắn hạt sáng, nó quét sơn xuống sàn, quái giẫm lên màu của bạn là tan.\n**Cách chơi:** Kéo một ngón để chạy, nhân vật để lại vệt sơn và cọ tự quét hai bên; bầy quái lội vào mảng màu thì chậm lại rồi tan thành vết sơn. Lên cấp không thêm hiệu ứng mà đổi kiểu cọ — sơn lan, sơn nổ, sơn chảy — nên tới cuối ván màn hình vẫn chỉ có nhân vật, quái và bức tranh dưới chân.\n**USP:** Vampire Survivors và Survivor.io có làm mờ hiệu ứng thì mất luôn cảm giác mạnh, vì sức mạnh của họ chính là hạt sáng; ở đây sức mạnh là diện tích sàn đã sơn, và hết ván camera kéo lên cho bạn một bức tranh để khoe.\n_C: Survivor.io + tô sàn chiếm đất · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-30/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "P",
+    "title": "NÉT THOÁT",
+    "genre": "Endless runner",
+    "source_game": "Subway Surfers / Temple Run 2",
+    "hook": "Runner mà lúc chết không hiện bảng bán hồi sinh: thời gian đứng hình ngay trước cú đâm và bạn tự vẽ đường thoát.",
+    "caption": "**#2 · NÉT THOÁT** — Endless runner\n**Nỗi đau:** Người chơi Subway Surfers đang giữ kỷ lục mà đâm tàu là ván dừng ở bảng hồi sinh: giá chìa khoá gấp đôi mỗi lần, hết chìa phải xem quảng cáo, có người xem liền 4 video vẫn không được hồi sinh.\n**Là gì:** Runner mà lúc chết không hiện bảng bán hồi sinh: thời gian đứng hình ngay trước cú đâm và bạn tự vẽ đường thoát.\n**Cách chơi:** Vuốt trái, phải, lên, xuống để né tàu và rào như mọi runner. Sắp đâm thì cảnh đứng hình, camera bay lên cao, bạn vẽ một nét xuyên đống tàu và nhân vật chạy đúng nét đó trong slow-motion; lần đầu 5 giây, rồi 3, rồi 1, nét chạm tàu là hết ván.\n**USP:** Subway Surfers và Temple Run 2 biến khoảnh khắc chết thành bảng bán hồi sinh bằng chìa khoá, đá quý hoặc quảng cáo, giá gấp đôi mỗi lần, và khó bỏ vì đó là nguồn thu; ở đây khoảnh khắc đó là màn vẽ nét xuyên đống tàu, cảnh đáng quay clip nhất mỗi ván.\n_P: Subway Surfers → màn hồi sinh thành màn vẽ đường · Fable 8/8/9/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 9,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-30/idea2.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "weekday_vi": "Chủ Nhật",
+  "letters": [
+   "P",
+   "E",
+   "M"
+  ],
+  "status": "sent",
+  "pick": "**#1 Trùng Là Đạn** — nỗi đau có bằng chứng mạnh, tấm vàng lộn nhào dễ quay clip",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "P",
+    "title": "TRÙNG LÀ ĐẠN",
+    "genre": "Bắn ná sưu tầm sticker",
+    "source_game": "Monopoly Go",
+    "hook": "Tấm vàng bạn thiếu cả mùa không nằm trong gói nào nữa: nó nằm trên đỉnh tháp, và 300 tấm trùng trong túi là 300 viên đạn.",
+    "caption": "**#1 · TRÙNG LÀ ĐẠN** — Bắn ná sưu tầm sticker\n**Nỗi đau:** Người chơi Monopoly Go mở gói cả mùa, trùng chất hàng trăm tấm mà album vẫn thiếu 1–2 tấm vàng; tấm vàng bị khoá không xin đổi được, muốn tự chọn phải gom 1.000 sao từ đồ trùng.\n**Là gì:** Tấm vàng bạn thiếu cả mùa không nằm trong gói nào nữa: nó nằm trên đỉnh tháp, và 300 tấm trùng trong túi là 300 viên đạn.\n**Cách chơi:** Kéo ná rồi thả, tấm trùng bay vào tòa tháp xếp bằng sticker; tấm nào rơi khỏi tháp là về album bạn. Tấm trùng 5 sao nặng như tảng đá, trúng chân tháp là cả tầng sập và tấm vàng trên đỉnh lộn nhào xuống tay bạn.\n**USP:** Monopoly Go bắt gom 1.000 sao trùng mới đổi được 1 tấm tự chọn, Pokémon TCG Pocket đổi trùng thành bụi; ở đây mỗi tấm trùng là một phát bắn vào đúng tấm bạn thiếu, điều họ khó copy vì album sống nhờ may rủi mở gói.\n_P: Monopoly Go → sticker trùng thành đạn ná · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-29/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "E",
+    "title": "MỘT NGÓN NĂM TƯỚNG",
+    "genre": "MOBA 1v1 cầm cả đội, trận 5 phút",
+    "source_game": "Mobile Legends: Bang Bang",
+    "hook": "Pha combat tổng 5 người ăn ý mà rank đơn không bao giờ cho bạn, giờ là một nét vẽ: cả 5 tướng đều là của bạn.",
+    "caption": "**#2 · MỘT NGÓN NĂM TƯỚNG** — MOBA 1v1 cầm cả đội, trận 5 phút\n**Nỗi đau:** Người chơi Mobile Legends leo rank một mình cứ vài trận lại dính đồng đội treo máy hoặc cố tình feed, mất sao dù mình chơi tốt, báo cáo không ai xử.\n**Là gì:** Pha combat tổng 5 người ăn ý mà rank đơn không bao giờ cho bạn, giờ là một nét vẽ: cả 5 tướng đều là của bạn.\n**Cách chơi:** Kéo một nét nối qua các tướng của mình rồi thả vào tướng địch, cả đội lao theo nét và tung chiêu đúng thứ tự bạn nối. Nối khống chế trước, sát thương sau là cả đội địch nằm xuống trong 2 giây; nối ngược thứ tự là đội bạn lao vào và chết sạch.\n**USP:** Mobile Legends và Honor of Kings sống bằng trận 5 người thật nên không bỏ được đồng đội; Magic Chess: Go Go không cần đồng đội nhưng tướng tự đánh, bạn chỉ xếp đội hình; ở đây chính tay bạn chỉ huy combat tổng.\n_E: Mobile Legends → bỏ 4 đồng đội người thật · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-29/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "M",
+    "title": "ĐƯỜNG NGẮM HẾT BÀN",
+    "genre": "Bida đối kháng trick shot",
+    "source_game": "8 Ball Pool",
+    "hook": "Bida phóng to đúng thứ 8 Ball Pool đang bán: hai người cùng một thế bi, ai cũng thấy trước mọi đường bi, thắng thua chỉ còn là ai nghĩ ra cú đẹp hơn.",
+    "caption": "**#3 · ĐƯỜNG NGẮM HẾT BÀN** — Bida đối kháng trick shot\n**Nỗi đau:** Người chơi 8 Ball Pool không nạp, cầm gậy cơ bản có vạch ngắm rất ngắn, còn đối thủ có gậy Aim cao thấy vạch dài hơn hẳn, nên thua là thua vì cây gậy.\n**Là gì:** Bida phóng to đúng thứ 8 Ball Pool đang bán: hai người cùng một thế bi, ai cũng thấy trước mọi đường bi, thắng thua chỉ còn là ai nghĩ ra cú đẹp hơn.\n**Cách chơi:** Kéo gậy, vạch sáng dài hết bàn vẽ trọn cú: bi cái chạm bi 3 vào lỗ góc, nảy hai băng chạm tiếp bi 5. Mỗi người 5 cơ trên cùng thế bi, 2 bi một cơ nhân đôi điểm, 3 bi nhân ba; hết lượt, màn hình chiếu cạnh nhau cú hay nhất hai bên: bạn ăn 2 bi, họ ăn 3.\n**USP:** 8 Ball Pool bán chỉ số Aim để kéo dài vạch, 8 Ball Champions bán Booster để đánh trick shot; ở đây vạch đầy đủ là luật chung, thứ họ khó copy vì phát miễn phí là xoá lý do mua gậy.\n_M: 8 Ball Pool → vạch ngắm phóng to hết bàn · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-29/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-28",
+  "weekday_vi": "Thứ Bảy",
+  "letters": [
+   "A",
+   "R",
+   "E"
+  ],
+  "status": "sent",
+  "pick": "**#1 Tiệm Băng Chuyền** — nỗi đau năng lượng kiểm chứng tốt, chưa game nào vẽ băng chuyền tự gộp",
+  "notes": [
+   "Chữ R: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "A",
+    "title": "TIỆM BĂNG CHUYỀN",
+    "genre": "Merge-2 xếp dây chuyền",
+    "source_game": "Gossip Harbor / Travel Town + Factorio",
+    "hook": "Game merge không có thanh năng lượng: bạn không chạm máy 100 lần, bạn vẽ một đường băng chuyền như trong Factorio rồi nhìn cả tiệm tự gộp đồ.",
+    "caption": "**#1 · TIỆM BĂNG CHUYỀN** — Merge-2 xếp dây chuyền\n**Nỗi đau:** Người chơi Gossip Harbor, Travel Town chạm máy tạo đồ 5–10 phút là cạn năng lượng, rồi phải chờ hàng giờ hoặc trả tiền mới chơi tiếp.\n**Là gì:** Game merge không có thanh năng lượng: bạn không chạm máy 100 lần, bạn vẽ một đường băng chuyền như trong Factorio rồi nhìn cả tiệm tự gộp đồ.\n**Cách chơi:** Kéo ngón tay từ hai cối xay bột để vẽ hai băng chuyền; bao bột tự trôi, hai băng chập vào một ngã ba là hai bao gộp thành bánh quy. Chập hai nhánh bánh quy vào ngã ba tiếp theo ra bông lan, xếp đủ 4 tầng ngã ba là cả dây chuyền tự gộp một mạch ra chiếc bánh kem 5 tầng đúng đơn khách.\n**USP:** Gossip Harbor và Travel Town sống bằng việc bán năng lượng cho từng cú chạm nên không thể cho máy tự chạy; ở đây cái khó là vẽ đường đi trên bàn chật, không phải chờ đồng hồ.\n_A: Factorio → băng chuyền thay cú chạm · Fable 9/8/8/8_",
+    "scores": {
+     "pain": 9,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-28/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "E",
+    "title": "RÚT BÓNG",
+    "genre": "Bubble shooter",
+    "source_game": "Bubble Witch 3 Saga / Bubble Pop! (BitMango)",
+    "hook": "Bubble shooter bỏ hẳn súng và hàng đạn ngẫu nhiên: cần màu nào, bạn tự tay rút viên màu đó khỏi chùm bóng.",
+    "caption": "**#2 · RÚT BÓNG** — Bubble shooter\n**Nỗi đau:** Người chơi Bubble Pop! của BitMango cần bóng xanh thì súng cứ ra hồng với lục, hết lượt là bị mời xem quảng cáo hoặc mua thêm lượt.\n**Là gì:** Bubble shooter bỏ hẳn súng và hàng đạn ngẫu nhiên: cần màu nào, bạn tự tay rút viên màu đó khỏi chùm bóng.\n**Cách chơi:** Chạm một viên ở mép dưới chùm bóng, kéo xuống như kéo ná rồi thả, viên đó bay ngược lên dính vào nhóm cùng màu và nổ khi đủ 3. Rút trúng viên \"cổ\" đang treo cả một cụm bên dưới là nửa màn hình bóng rơi như chùm nho đứt cuống.\n**USP:** Bubble Witch 3 Saga và Bubble Pop! bắn từ hàng đạn ngẫu nhiên rồi bán thêm lượt khi kẹt màu, còn Magical Drop VI rút bóng theo cột để đấu tốc độ; ở đây mọi viên đạn nằm sẵn trên chùm treo trần nên màn nào cũng giải được bằng đầu, thứ họ khó bỏ vì mọi màn cũ dựng quanh may rủi.\n_E: Bubble Witch 3 → bỏ súng, đạn rút từ chùm bóng · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-28/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "weekday_vi": "Thứ Sáu",
+  "letters": [
+   "A",
+   "M",
+   "S"
+  ],
+  "status": "sent",
+  "pick": "**#2 Cờ Từng Nước** — nỗi đau thật, Chess.com khó copy vì đang bán phân tích từng nước",
+  "notes": [
+   "Chữ M: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "A",
+    "title": "VẠCH SO",
+    "genre": "Tìm điểm khác biệt",
+    "source_game": "5 Differences Online / Differences (Easybrain)",
+    "hook": "Một ảnh toàn màn hình với thanh so trước/sau của app chỉnh ảnh: trái vạch là ảnh A, phải là B.",
+    "caption": "**#1 · VẠCH SO** — Tìm điểm khác biệt\n**Nỗi đau:** Người chơi 5 Differences Online có lúc kẹt ở chỗ khác cuối cùng: một chi tiết tí xíu nằm trong vùng tối, dò từng góc hai ảnh vẫn không thấy.\n**Là gì:** Một ảnh toàn màn hình với thanh so trước/sau của app chỉnh ảnh: trái vạch là ảnh A, phải là B.\n**Cách chơi:** Vuốt một cái, vạch quét qua ảnh trong 4 giây, không dừng không lùi; chỗ nào khác thì đồ vật giật đổi ngay mép vạch, chiếc cốc nửa đỏ nửa xanh, chạm trúng là khoá lại. Mỗi màn 3 lượt quét, chọn ngang hay dọc; còn sót thì lượt cuối chậm gấp đôi, vẫn sót thì chỗ đó tự nháy, không màn nào kẹt chết.\n**USP:** 5 Differences Online và Differences của Easybrain đều bắt bạn dò từng góc trên hai ảnh, kẹt thì phóng to hoặc bấm gợi ý; ở đây chỗ khác tự giật dưới vạch nên không phải dò, và cú giật nửa nọ nửa kia đáng quay clip.\n_A: 5 Differences → thanh so trước/sau · Fable 8/8/8/9_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 9
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-27/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "S",
+    "title": "CỜ TỪNG NƯỚC",
+    "genre": "Cờ vua xếp hạng",
+    "source_game": "Chess.com / Lichess",
+    "hook": "Cờ vua giữ nguyên luật, chỉ thay một thứ: điểm tính theo chất lượng từng nước so với đối thủ, nên ván thua mà bạn đi hay hơn thì không bị trừ.",
+    "caption": "**#2 · CỜ TỪNG NƯỚC** — Cờ vua xếp hạng\n**Nỗi đau:** Người chơi Chess.com vừa qua mốc 1500 thì không dám bấm ván xếp hạng nữa vì sợ thua vài ván là rơi lại mốc cũ, có người ngừng chơi xếp hạng mấy tháng liền.\n**Là gì:** Cờ vua giữ nguyên luật, chỉ thay một thứ: điểm tính theo chất lượng từng nước so với đối thủ, nên ván thua mà bạn đi hay hơn thì không bị trừ.\n**Cách chơi:** Trong ván không hiện điểm, bạn đánh như cờ thường; hết ván, màn hình chạy lại từng nước, mỗi nước bật +2, 0 hay −5, hai thanh điểm hai bên dâng song song. Kết quả có thể là \"THUA · +5\": thua vì một nước hớ, nhưng cả ván bạn đi hay hơn đối thủ nên điểm vẫn lên.\n**USP:** Chess.com chấm từng nước trong Game Review nhưng bản miễn phí chỉ một lượt mỗi ngày và không tính vào rating, Accuracy của Lichess cũng chỉ để xem; chấm mọi ván là cho không thứ họ bán.\n_S: Chess.com → điểm theo nước, không theo ván · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-27/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "weekday_vi": "Thứ Ba",
+  "letters": [
+   "S",
+   "C",
+   "M"
+  ],
+  "status": "sent",
+  "pick": "**#1 BẾP ĐỨNG HÌNH** — chưa game mobile nào làm, đạt cả 4 ngưỡng, prototype 2–3 tuần",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "S",
+    "title": "BẾP ĐỨNG HÌNH",
+    "genre": "Nấu ăn giải đố",
+    "source_game": "Cooking Fever",
+    "hook": "Game nấu ăn mà cả quán đứng hình chờ bạn nghĩ: đồng hồ chỉ chạy khi bạn chạm, không chạm thì khách, chảo và khói đều đứng yên.",
+    "caption": "**#1 · BẾP ĐỨNG HÌNH** — Nấu ăn giải đố\n**Nỗi đau:** Người chơi Cooking Fever qua tới màn khó thì khách vào dồn dập, thanh kiên nhẫn tụt nhanh hơn ngón tay chạm kịp, thua vì tay chậm chứ không vì tính sai, và muốn qua thì phải mua nâng cấp bếp.\n**Là gì:** Game nấu ăn mà cả quán đứng hình chờ bạn nghĩ: đồng hồ chỉ chạy khi bạn chạm, không chạm thì khách, chảo và khói đều đứng yên.\n**Cách chơi:** Mỗi cú chạm (thả thịt lên chảo, rót nước, đưa món, hoặc chạm đồng hồ cát để chờ) cho quán chạy đúng 1 nhịp: thịt chín thêm 1 nấc, thanh kiên nhẫn của khách tụt 1 vạch; buông tay thì mọi thứ đứng yên. Màn cho 40 chạm và 12 khách, hết chạm mà còn khách là thua, dư chạm là thêm sao; xong màn, game tua lại cả ca ở tốc độ thật: 12 khách trong 40 giây.\n**USP:** Cooking Fever và Cooking Madness bán nâng cấp và booster để kịp đồng hồ nên không bỏ được đồng hồ; ở đây thắng nhờ thứ tự đúng, và đoạn tua tốc độ thật là clip thần bếp để khoe.\n_S: Cooking Fever → đồng hồ chạy theo cú chạm · Fable 8/8/8/9_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 9
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-24/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "C",
+    "title": "CÂU TƯỚNG",
+    "genre": "Sưu tầm tướng",
+    "source_game": "Genshin Impact / Honkai: Star Rail + câu cá",
+    "hook": "Game sưu tầm tướng mà quay gacha là đi câu: con tướng 5 sao bạn muốn bơi sẵn dưới hồ từ ngày đầu, không có 50/50, chỉ còn bạn đủ mồi và đủ tay hay không.",
+    "caption": "**#2 · CÂU TƯỚNG** — Sưu tầm tướng\n**Nỗi đau:** Người chơi Genshin Impact, Honkai: Star Rail dành 80–90 lượt quay cho một nhân vật, ra ánh vàng rồi vẫn \"lệch 50/50\" thành người khác, vì quay mù thì trả tiền trước rồi mới biết ra ai.\n**Là gì:** Game sưu tầm tướng mà quay gacha là đi câu: con tướng 5 sao bạn muốn bơi sẵn dưới hồ từ ngày đầu, không có 50/50, chỉ còn bạn đủ mồi và đủ tay hay không.\n**Cách chơi:** Kéo ngón ra sau rồi thả để quăng mồi trúng cái bóng vàng; cắn câu thì giữ ngón để kéo, buông khi dây đỏ kẻo đứt, 20 giây giằng co là lên bờ. Mỗi lần dây đứt, thanh sức của nó mất 1/8 và không hồi, nên tệ nhất 8 mồi là chắc chắn lên.\n**USP:** Genshin Impact, Honkai: Star Rail bắt trả trước khi biết ra ai, Duet Night Abyss bỏ hẳn gacha, tướng nào cũng cày là có nên mất luôn hồi hộp; ở đây bạn thấy tướng trước mà vẫn có 20 giây giằng co để quay clip.\n_C: gacha tướng + câu cá → thấy tướng trước, trần 8 mồi · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-24/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "M",
+    "title": "CUỘN TRANH",
+    "genre": "Ghép hình truyện tranh",
+    "source_game": "Jigsaw Puzzles (Easybrain) / Jigsaw Puzzle (MobilityWare)",
+    "hook": "Ghép hình mà bức tranh là một tập truyện tranh dọc: bàn chỉ rộng 4 mảnh và dài ra, nên 300 mảnh vẫn to bằng ngón cái.",
+    "caption": "**#3 · CUỘN TRANH** — Ghép hình truyện tranh\n**Nỗi đau:** Người chơi ghép hình trên điện thoại (Jigsaw Puzzles của Easybrain, Jigsaw Puzzles Classic Games) chọn bức nhiều mảnh thì mảnh bé tới mức khó nhìn, hay lạc ra ngoài bàn; bản MobilityWare trên iPhone còn chặn ở 400 mảnh, iPad được 1.024.\n**Là gì:** Ghép hình mà bức tranh là một tập truyện tranh dọc: bàn chỉ rộng 4 mảnh và dài ra, nên 300 mảnh vẫn to bằng ngón cái.\n**Cách chơi:** Mỗi khung truyện 12 mảnh; khay dưới đáy trộn mảnh khung này với vài mảnh khung sau, bạn tìm và kéo lên, khớp là tách một tiếng. Mảnh cuối khớp thì con mèo trong khung nhảy khỏi mép tranh, rơi xuống khung trống bên dưới, cả cuộn trượt theo.\n**USP:** Easybrain, MobilityWare bán ảnh vuông nên càng nhiều mảnh càng teo, Vita Jigsaw quảng cáo mảnh to mà vẫn bị chê mảnh nhỏ, khó nhìn; ở đây bàn dài ra nên mảnh không teo, và muốn copy họ phải vẽ lại cả kho ảnh thành truyện dọc có khung động.\n_M: Jigsaw → bàn thu còn 4 mảnh ngang, dài thành cuộn · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-24/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "weekday_vi": "Thứ Hai",
+  "letters": [
+   "S",
+   "A",
+   "M"
+  ],
+  "status": "sent",
+  "pick": "**#3 MỘT NƯỚC** — đạt cả 4 ngưỡng, rủi ro thấp nhất, prototype 2–3 tuần",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "S",
+    "title": "TIẾN LÊN NHẶT BÀI",
+    "genre": "Bài lá đối kháng",
+    "source_game": "Tiến Lên Miền Nam (Pig Hunters / ZingPlay)",
+    "hook": "Tiến lên giữ nguyên luật đánh, chỉ thay một thứ: không ai chia bài, hai người giành nhau từng xấp bài nằm giữa bàn.",
+    "caption": "**#1 · TIẾN LÊN NHẶT BÀI** — Bài lá đối kháng\n**Nỗi đau:** Người chơi Tiến Lên online như Pig Hunters bị chia bài xấu ván này qua ván khác, thấy đối thủ ra tứ quý chặt heo mà chỉ biết nghi app chia bịp, vì thua từ lúc chia.\n**Là gì:** Tiến lên giữ nguyên luật đánh, chỉ thay một thứ: không ai chia bài, hai người giành nhau từng xấp bài nằm giữa bàn.\n**Cách chơi:** Đầu ván có 8 xấp 3 lá, mỗi xấp 2 lá ngửa 1 lá úp; hai người lần lượt chạm giành xấp tới khi mỗi người đủ 12 lá, rồi đánh tiến lên 1v1. Thấy đối thủ giành 2 heo, bạn gom 4 đôi thông chờ chặt đôi heo, và ván thua nào cũng soi lại được xấp mình nhặt sai.\n**USP:** Tiến Lên ZingPlay bán gold vào bàn, Pig Hunters sống nhờ quảng cáo, cả hai cần bài may giữ chân người yếu nên khó bỏ chia ngẫu nhiên; ở đây bài do tay mình nhặt, và pha chặt heo đoán trước là thứ để khoe.\n_S: Tiến Lên → chia bài thành nhặt bài · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-23/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "A",
+    "title": "NGHE LÀ CHƠI",
+    "genre": "Game nhạc chạm phím",
+    "source_game": "Magic Tiles 3 + Shazam",
+    "hook": "Game nhạc mượn cách Shazam nghe bài quanh bạn: bài nào đang phát ra loa, 5 giây sau bài đó là màn chơi, kể cả bài vừa ra sáng nay.",
+    "caption": "**#2 · NGHE LÀ CHƠI** — Game nhạc chạm phím\n**Nỗi đau:** Người chơi Magic Tiles 3 đang nghe một bài ở nhà hay ở quán, muốn chơi đúng bài đó thì kho không có, hoặc có mà khoá sau gói VIP trả theo tuần.\n**Là gì:** Game nhạc mượn cách Shazam nghe bài quanh bạn: bài nào đang phát ra loa, 5 giây sau bài đó là màn chơi, kể cả bài vừa ra sáng nay.\n**Cách chơi:** Mở bài trên loa, TV hay máy khác rồi đặt điện thoại gần đó; game nghe 5 giây để bắt nhịp và thả phím đen xuống 4 làn, bạn chạm đúng lúc phím chạm vạch, mỗi cú đúng vang một tiếng trống. Nhạc dồn thì phím rơi dày, đoạn nhạc to nhất phím phát sáng nhân đôi điểm; đổi bài thì 3 giây sau màn chơi bắt nhịp bài mới.\n**USP:** Magic Tiles 3 khoá bài sau gói VIP, Beatstar đã đóng cửa, BEAT MP3 cần file mp3 trong máy; ở đây kho nhạc là mọi bài đang phát ra loa.\n_A: Shazam → bài đang phát quanh bạn thành màn chơi · Fable 8/8/9/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 9,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-23/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "M",
+    "title": "MỘT NƯỚC",
+    "genre": "Match-3 giải đố",
+    "source_game": "Royal Match",
+    "hook": "Match-3 mà cả màn chỉ có 1 nước: không có kẹo rơi may rủi, chỉ có một cú vuốt làm sạch cả bàn, và bạn phải tìm ra nó.",
+    "caption": "**#3 · MỘT NƯỚC** — Match-3 giải đố\n**Nỗi đau:** Người chơi Royal Match thua ở nước cuối vì kẹo rơi xấu, rồi bị mời trả 900 xu cho 5 nước nữa, nên thua mà không biết do mình dở hay do máy.\n**Là gì:** Match-3 mà cả màn chỉ có 1 nước: không có kẹo rơi may rủi, chỉ có một cú vuốt làm sạch cả bàn, và bạn phải tìm ra nó.\n**Cách chơi:** Giữ ngón lên một cặp ô để xem nhịp nổ đầu, rồi vuốt đổi; kẹo nổ, 2 hàng kẹo mờ chờ sẵn trên mép bàn rơi xuống và nổ tiếp như domino tới khi sạch bàn. Giải ngay lần đầu được 3 sao, mỗi lần thử sai mất 1 sao, hết 3 lần thì bàn xếp lại thành đề mới mà không mất mạng, không mất xu.\n**USP:** Royal Match và Candy Crush kiếm tiền từ nước đi thêm nên một màn 1 nước là màn họ không bán được gì; ở đây thắng thua do mắt mình, và mỗi lần thắng là một pha nổ sạch bàn đáng quay clip.\n_M: Royal Match → cả màn thu còn 1 nước · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-23/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "weekday_vi": "Thứ Sáu",
+  "letters": [
+   "P",
+   "A",
+   "C"
+  ],
+  "status": "sent",
+  "pick": "**#1 Cắm Cờ** — điểm lưu thành bậc leo, prototype một tháp trong 2–4 tuần",
+  "notes": [
+   "Chữ A: chưa có ý qua Fable hôm nay",
+   "Chữ C: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "P",
+    "title": "CẮM CỜ",
+    "genre": "Leo tháp một chạm",
+    "source_game": "Jump King / Tower of Hell",
+    "hook": "Leo tháp chỉ có 3 lá cờ: cắm xuống đất là điểm lưu, cắm vào vách là bậc thang, không bao giờ được cả hai.",
+    "caption": "**#1 · CẮM CỜ** — Leo tháp một chạm\n**Nỗi đau:** Người chơi Tower of Hell trên Roblox hay Jump King trên điện thoại leo mấy phút gần tới đỉnh, trượt một cú là rơi về chân tháp hoặc mất mấy tầng.\n**Là gì:** Leo tháp chỉ có 3 lá cờ: cắm xuống đất là điểm lưu, cắm vào vách là bậc thang, không bao giờ được cả hai.\n**Cách chơi:** Giữ ngón cái để nạp lực, thả ra là nhân vật bật theo vạch ngắm; chạm lá cờ trên lưng để cắm xuống chỗ đang đứng, lần sau ngã chỉ trượt về lá cờ gần nhất. Cú xoắn: cắm cờ ngang vào vách là có bậc với tới mỏm cao nhưng mất một điểm lưu, và chạm lại lá cờ cũ là nhổ nó về lưng để dùng tiếp.\n**USP:** Tower of Hell, Jump King và Getting Over It vẽ tháp cho người không có điểm lưu nên cú ngã chỉ là hình phạt; ở đây mỗi mỏm đá được vẽ để bạn phải chọn cờ làm điểm lưu hay bậc đứng.\n_P: Jump King → điểm lưu thành bậc leo · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-20/idea1.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "weekday_vi": "Thứ Năm",
+  "letters": [
+   "R",
+   "P",
+   "M"
+  ],
+  "status": "sent",
+  "pick": "**#3 ĐÊM BÃO 5 PHÚT** — nỗi đau chắc nhất, chính nhà phát hành thừa nhận quảng cáo lệch game.",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "R",
+    "title": "KHỐI TRẢ ĐŨA",
+    "genre": "Block puzzle đối kháng",
+    "source_game": "Block Blast",
+    "hook": "Block puzzle 1v1 không có máy chia khối: khối nào rơi vào bàn bạn cũng do đối thủ chọn, nên thua là có người để trả đũa.",
+    "caption": "**#1 · KHỐI TRẢ ĐŨA** — Block puzzle đối kháng\n**Nỗi đau:** Người chơi Block Blast đang có ván 2.000 điểm thì máy chia liền ba khối không chỗ nào vừa, thua mà chỉ biết nghi game cố tình ép mình xem quảng cáo.\n**Là gì:** Block puzzle 1v1 không có máy chia khối: khối nào rơi vào bàn bạn cũng do đối thủ chọn, nên thua là có người để trả đũa.\n**Cách chơi:** Mỗi lượt bạn kéo 3 khối vào bàn 8×8 của mình, rồi chạm chọn 3 trong 5 khối ở khay giữa để gửi sang bàn đối thủ thu nhỏ phía trên. Thấy bàn nó chỉ còn khe một ô, bạn gửi 3 khối không lọt khe, nó hết chỗ đặt là thua; nhưng nếu nó xoá 2 hàng một lúc, khối hiểm nhất bay ngược về bàn bạn.\n**USP:** Block Blast sống nhờ quảng cáo hồi sinh nên không thể bỏ máy chia khối; Woody Battle 2 cho gửi khối sang nhưng khối chính vẫn do máy chia; ở đây 100% khối bạn nhận là do đối thủ chọn.\n_R: Block Blast → người chơi thành máy chia khối · Fable 9/8/8/8_",
+    "scores": {
+     "pain": 9,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-19/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "P",
+    "title": "THÀNH CHỜ CHỦ",
+    "genre": "Thủ thành PvP bất đồng bộ",
+    "source_game": "Clash of Clans / Last War",
+    "hook": "Game thủ thành mà replay trận bị đánh không phải để xem: nó là màn chơi, 3 trận đầu mỗi ngày nằm chờ chính tay bạn ra thủ.",
+    "caption": "**#2 · THÀNH CHỜ CHỦ** — Thủ thành PvP bất đồng bộ\n**Nỗi đau:** Người chơi Last War vừa hết khiên là bị đánh ngay, tài nguyên mất sạch mà mình không được đỡ một đòn, muốn yên thì phải mua khiên hoặc bám liên minh.\n**Là gì:** Game thủ thành mà replay trận bị đánh không phải để xem: nó là màn chơi, 3 trận đầu mỗi ngày nằm chờ chính tay bạn ra thủ.\n**Cách chơi:** Đối thủ thả quân vào thành bạn lúc 2 giờ sáng; sáng ra bạn mở \"Trận chờ\", quân họ đổ vào đúng chỗ cũ và bạn chạm bắn tháp, kéo bẫy băng chặn ngõ, quân địch tự đổi đường. Bạn có 24 giờ để ra thủ; giữ được kho thì tài nguyên còn nguyên và kẻ đánh nhận tin \"bị đánh bật\".\n**USP:** Last War tự tính kết quả, Clash of Clans để AI thủ thay bạn; ở đây trận đánh chờ tay bạn đỡ, điều họ khó copy vì phải treo kết quả của kẻ đánh và viết lại cả kinh tế cướp tài nguyên.\n_P: Clash of Clans → replay thành màn phòng thủ · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-19/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "M",
+    "title": "ĐÊM BÃO 5 PHÚT",
+    "genre": "Sinh tồn quản lý thu nhỏ",
+    "source_game": "Whiteout Survival",
+    "hook": "Cảnh quảng cáo đó thành cả game: một đêm bão 5 phút trên một màn hình, chơi ngay, không đồng hồ chờ.",
+    "caption": "**#3 · ĐÊM BÃO 5 PHÚT** — Sinh tồn quản lý thu nhỏ\n**Nỗi đau:** Người tải Whiteout Survival vì quảng cáo cảnh cứu dân lạnh cóng quanh lò sưởi thì vào game toàn chờ đồng hồ xây nhà; nhà phát hành còn trả lời rằng quảng cáo chỉ là \"một phần nhỏ\" của game.\n**Là gì:** Cảnh quảng cáo đó thành cả game: một đêm bão 5 phút trên một màn hình, chơi ngay, không đồng hồ chờ.\n**Cách chơi:** Kéo xẻng than vào lò để vòng sáng ấm phình to, rồi kéo từng người dân vào vòng trước khi họ hoá xanh. Phút thứ tư than chỉ đủ một vòng nhỏ: kéo người thợ mỏ thì đêm sau có thêm than, kéo đứa trẻ thì làng giữ được hy vọng và sáng mai không ai bỏ đi.\n**USP:** Whiteout Survival, Frozen City chỉ cho bạn cứu dân quanh lò ở màn mở đầu rồi kéo bạn về đồng hồ chờ vì họ bán tăng tốc; ở đây đêm bão là cả game, người bạn cứu hôm nay quyết định đêm mai.\n_M: Whiteout Survival → cả thành phố thu còn một đêm · Fable 9/8/8/9_",
+    "scores": {
+     "pain": 9,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 9
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-19/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-18",
+  "weekday_vi": "Thứ Tư",
+  "letters": [
+   "P",
+   "E",
+   "C"
+  ],
+  "status": "sent",
+  "pick": "**#2 Ludo Búng** — xúc xắc \"gian\" có review thật, cú búng húc quân đáng quay clip",
+  "notes": [
+   "Chữ P: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "E",
+    "title": "Ban Nhạc Không Tắt",
+    "genre": "Rhythm một chạm",
+    "source_game": "Dancing Line / Geometry Dash",
+    "hook": "Rhythm game không có Game Over: mỗi lần sai, một nhạc công bỏ đi, nhưng bài vẫn chạy tới điệp khúc.",
+    "caption": "**#1 · BAN NHẠC KHÔNG TẮT** — Rhythm một chạm\n**Nỗi đau:** Người chơi Geometry Dash lệch một nhịp ở 90% bài là vỡ tan, nhạc tắt phụt, phải chơi lại từ giây đầu; ở Dancing Line thì mỗi lần chết là một quảng cáo, muốn đi tiếp lại phải xem thêm quảng cáo để hồi sinh.\n**Là gì:** Rhythm game không có Game Over: mỗi lần sai, một nhạc công bỏ đi, nhưng bài vẫn chạy tới điệp khúc.\n**Cách chơi:** Chạm đúng nhịp để vệt sáng rẽ góc theo đường nhạc; đâm vào tường thì vệt sáng nảy về đường và một nhạc công tắt tiếng — trống im trước, rồi bass, rồi guitar. Chạm trúng nốt vàng là gọi một người quay lại, nên tới điệp khúc cuối bạn hoặc nghe cả ban nổ tung, hoặc chỉ còn tiếng piano lẻ loi.\n**USP:** Dancing Line, Geometry Dash phát một file nhạc nguyên khối nên sai là chỉ có thể dừng bài; ở đây mỗi bài thu tách 4 nhạc cụ và đường chạy vẽ theo từng lớp, họ muốn copy phải làm lại cả kho bài.\n_E: Dancing Line → bỏ cái chết, nhạc thành thanh máu · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-18/idea2.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "C",
+    "title": "Ludo Búng",
+    "genre": "Board game đối kháng",
+    "source_game": "Ludo King + Carrom",
+    "hook": "Ludo mà xúc xắc là viên đạn do chính tay bạn búng: nó dừng ở đâu thì bạn đi bấy nhiêu, húc quân nào thì quân đó lùi.",
+    "caption": "**#2 · LUDO BÚNG** — Board game đối kháng\n**Nỗi đau:** Người chơi Ludo King sắp về đích thì liên tục ra số xấu, quân bị đá về chuồng, và chỉ còn biết gõ review \"xúc xắc gian lận\" vì không có cách nào tự quyết.\n**Là gì:** Ludo mà xúc xắc là viên đạn do chính tay bạn búng: nó dừng ở đâu thì bạn đi bấy nhiêu, húc quân nào thì quân đó lùi.\n**Cách chơi:** Kéo ngón tay ra sau rồi thả để búng xúc xắc lăn dọc đường đua trước quân bạn: nó dừng cách mấy ô thì quân bạn tiến bấy nhiêu, vệt mờ chỉ vẽ nửa đường. Lăn qua quân đối thủ là húc quân đó bật ngược về sau một ô nhưng xúc xắc mất một ô đà, dừng đè lên quân nào là quân đó về chuồng — mỗi cú búng là chọn đi xa hay húc quân.\n**USP:** Ludo King, Ludo STAR để máy tung nên luôn bị nghi gian, Ludo SuperStar bỏ xúc xắc thì chỉ còn chọn số; ở đây xúc xắc là vật thể húc quân trên đường lăn — đổi luật đá quân và phải dựng vật lý đồng bộ online, không thêm được bằng một chế độ.\n_C: Ludo King + búng carrom → xúc xắc thành đạn · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-18/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "weekday_vi": "Thứ Ba",
+  "letters": [
+   "R",
+   "E",
+   "M"
+  ],
+  "status": "sent",
+  "pick": "**#3 Lọ Vũ Trụ** — nỗi đau có review thật, cú lùi camera đáng quay clip",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "R",
+    "title": "Bão Ngược",
+    "genre": "Battle royale nhìn từ trên",
+    "source_game": "Free Fire / PUBG Mobile",
+    "hook": "Chết rồi thì bạn là vòng bo: bị hạ là bạn cầm một khúc bão, nuốt được ai thì sống lại ngay chỗ người đó.",
+    "caption": "**#1 · BÃO NGƯỢC** — Battle royale nhìn từ trên\n**Nỗi đau:** Người chơi Free Fire, PUBG Mobile chờ sảnh, nhảy dù rồi bị hạ ngay phút đầu, sau đó chỉ còn ngồi xem hoặc thoát ra xếp hàng lại.\n**Là gì:** Chết rồi thì bạn là vòng bo: bị hạ là bạn cầm một khúc bão, nuốt được ai thì sống lại ngay chỗ người đó.\n**Cách chơi:** Còn sống thì kéo cần để chạy, chạm nút bắn; bị hạ thì bạn kéo ngón tay đẩy khúc bão của mình lấn vào bản đồ. Càng nhiều người chết, bão càng nhiều tay đẩy; khúc nào nuốt trúng người sống thì chủ khúc hồi sinh tại chỗ với súng nạn nhân, nên ván 6 phút ai cũng chơi tới cuối.\n**USP:** Warzone Zombie Royale, Apex Shadow Royale cho người chết quay lại làm zombie hay bóng ma, vẫn là thêm một tay đánh dịp Halloween; ở đây người chết lái chính vòng bo, thứ họ khó thêm vì vòng bo của họ do máy định sẵn.\n_R: Free Fire → người chết lái vòng bo · Fable 8/8/9/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 9,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-17/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "E",
+    "title": "Ném Bài",
+    "genre": "Đánh bài trùng màu 1v1",
+    "source_game": "UNO! (Mattel163)",
+    "hook": "Bài trùng màu kiểu UNO mà hai bên cầm y hệt 10 lá, không có chồng bốc, và lá +2 là bạn ném 2 lá của mình sang tay đối thủ.",
+    "caption": "**#2 · NÉM BÀI** — Đánh bài trùng màu 1v1\n**Nỗi đau:** Người chơi UNO! trên điện thoại thua liền mấy ván vì đối thủ cầm 3 lá +4 còn mình toàn lá số, rồi chỉ biết viết review \"máy chia bài gian\".\n**Là gì:** Bài trùng màu kiểu UNO mà hai bên cầm y hệt 10 lá, không có chồng bốc, và lá +2 là bạn ném 2 lá của mình sang tay đối thủ.\n**Cách chơi:** Kéo một lá cùng màu hoặc cùng số thả vào giữa bàn; không có lá hợp thì mất lượt chứ không bốc, và vì bài y hệt nên bạn biết đối thủ còn gì. Cú đã nhất là đánh +2 đỏ rồi ném 2 lá xanh cho người vừa hết đỏ: họ dày tay thêm mà vẫn phải bỏ lượt.\n**USP:** UNO! của Mattel163 sống bằng chồng bốc nên thua là đổ cho máy, Tiến Lên chia xấu là thua cả ván; ở đây hai bên cầm bài y hệt và +2 là nước của bạn, thứ UNO! khó đổi vì bốc bài là luật gốc của thương hiệu.\n_E: UNO! → bỏ chồng bốc, +2 thành ném bài · Fable 8/8/8/9_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 9
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-17/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "M",
+    "title": "Lọ Vũ Trụ",
+    "genre": "Thả quả hợp nhất",
+    "source_game": "Suika Game",
+    "hook": "Ra quả to nhất là camera lùi xa, cả lọ co thành một hạt trong lọ lớn hơn, và mỗi lần lùi là một điểm lưu.",
+    "caption": "**#3 · LỌ VŨ TRỤ** — Thả quả hợp nhất\n**Nỗi đau:** Người chơi Suika Game, I Want Watermelon xếp cẩn thận 20 phút, rồi một quả nảy lệch chạm vạch đỏ là mất sạch.\n**Là gì:** Ra quả to nhất là camera lùi xa, cả lọ co thành một hạt trong lọ lớn hơn, và mỗi lần lùi là một điểm lưu.\n**Cách chơi:** Kéo ngang để ngắm, thả tay cho quả rơi; hai quả giống nhau chạm là nhập thành quả to hơn, chỉ 6 nấc nên 3 phút đã ra quả to nhất. Lúc đó màn hình lùi xa: cả lọ trái cây co thành một viên bi rơi vào bể bi, bạn cần ghép hai viên như thế mới lên được tầng hành tinh; tràn lọ chỉ mất tầng đang chơi.\n**USP:** Suika Game, Suika Game Planet, Planet Drop chỉ có một lọ, ra quả to nhất xong vẫn chờ tràn; ở đây cả lọ bạn vừa xếp thành một viên bi phải ghép tiếp ở tầng trên, nên cú lùi camera là luật chơi chứ không phải hiệu ứng.\n_M: Suika Game → quả to nhất thành hạt của lọ lớn · Fable 8/8/9/9_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 9,
+     "build_now": 9
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-17/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-16",
+  "weekday_vi": "Thứ Hai",
+  "letters": [
+   "E",
+   "R",
+   "S"
+  ],
+  "status": "sent",
+  "pick": "**#2 Bầy Đàn** — lật vai thấy ngay, khép vòng vây đáng quay clip",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "E",
+    "title": "Bida Không Chờ",
+    "genre": "Bida đối kháng 1v1",
+    "source_game": "8 Ball Pool",
+    "hook": "Bida bỏ hẳn lượt: hai người đánh chung một bàn cùng lúc, không ai ngồi xem ai.",
+    "caption": "**#1 · BIDA KHÔNG CHỜ** — Bida đối kháng 1v1\n**Nỗi đau:** Người chơi 8 Ball Pool vào bàn cược mà đối thủ được phá bi trước là ngồi nhìn họ dọn sạch bàn trong 15 giây, mất tiền cược khi chưa kịp đánh cơ nào.\n**Là gì:** Bida bỏ hẳn lượt: hai người đánh chung một bàn cùng lúc, không ai ngồi xem ai.\n**Cách chơi:** Bi cái trắng của bạn dừng là kéo cơ nhắm rồi thả ngay, trong khi đối thủ cũng đang đánh bi cái đỏ của họ trên cùng bàn; bạn ăn bi sọc, họ ăn bi trơn. Hai bi cái được phép tông nhau, nên một cú thả đúng lúc hất văng bi trơn của đối thủ đang lăn vào lỗ, và ai ăn hết 7 bi rồi bi 8 trước thì thắng.\n**USP:** 8 Ball Pool bắt bạn chờ lượt; Pool Blitz bỏ chờ nhưng mỗi người một bàn riêng nên không ai chạm được bi của ai; ở đây chung một bàn và bi cái đâm nhau, thứ Miniclip khó thêm vì luật, xếp hạng và cược đều xây trên lượt.\n_E: 8 Ball Pool → bỏ lượt, hai người cùng bàn · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-16/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "R",
+    "title": "Bầy Đàn",
+    "genre": "Survivor phe quái",
+    "source_game": "Survivor.io / Vampire Survivors",
+    "hook": "Lật vai: bạn là bầy 300 con quái, anh hùng tự bắn là máy, và bạn có 3 phút để nuốt hắn trước khi hắn lên cấp 10.",
+    "caption": "**#2 · BẦY ĐÀN** — Survivor phe quái\n**Nỗi đau:** Người chơi Survivor.io, Vampire Survivors từ phút thứ 3 chỉ còn kéo nhân vật đi vòng tròn, game tự bắn hết, việc duy nhất phải nghĩ là cầu may 1 trong 3 thẻ.\n**Là gì:** Lật vai: bạn là bầy 300 con quái, anh hùng tự bắn là máy, và bạn có 3 phút để nuốt hắn trước khi hắn lên cấp 10.\n**Cách chơi:** Kéo một ngón tay, cả bầy chảy theo như đàn cá; con nào chạm anh hùng thì trừ máu hắn, con nào bị bắn chết thì rơi kinh nghiệm cho hắn lên cấp. Lao thẳng vào là nuôi hắn, nên bạn vòng bầy thành vòng vây rồi khép lại cùng lúc, cả bầy nuốt chửng anh hùng giữa màn hình.\n**USP:** Survivor.io, Vampire Survivors cho bạn một nhân vật tự bắn; bản thử PC Reverse Survivors chỉ cho chọn hướng thả quái, còn ở đây một ngón tay lái cả bầy, và Habby khó lật vai vì mọi nâng cấp đều xây cho anh hùng.\n_R: Survivor.io → bạn là bầy quái săn anh hùng · Fable 8/8/9/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 9,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-16/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "S",
+    "title": "Kho Thăng Bằng",
+    "genre": "Triple match 3D",
+    "source_game": "Triple Match 3D / Match Factory",
+    "hook": "Triple match bỏ đồng hồ, thay bằng một cái mâm thăng bằng: bạn có bao lâu cũng được, miễn đống đồ không đổ.",
+    "caption": "**#3 · KHO THĂNG BẰNG** — Triple match 3D\n**Nỗi đau:** Người chơi Triple Match 3D, Match Factory tới màn khó là thua vì đồng hồ: món cần tìm bị vùi dưới đáy đống đồ, hết giờ phải trả xu mua thêm một phút.\n**Là gì:** Triple match bỏ đồng hồ, thay bằng một cái mâm thăng bằng: bạn có bao lâu cũng được, miễn đống đồ không đổ.\n**Cách chơi:** Chạm món nào thì món đó bay xuống khay 7 ô, đủ 3 món giống nhau là biến mất, y như game quen. Nhưng cả đống đồ nằm trên một cái mâm kê trên một cái chốt: nhặt một bên là mâm nghiêng về bên kia, quá vạch đỏ là cả đống trượt khỏi mâm, nên muốn moi món dưới đáy phải nhặt đều hai bên khi mâm kêu kẽo kẹt.\n**USP:** Triple Match 3D và Match Factory sống bằng bán thêm giờ lúc hết đồng hồ nên khó bỏ đồng hồ; ở đây không có giờ để bán, cái căng nằm ở tay bạn, và mỗi lần mâm suýt lật là một clip.\n_S: Triple Match 3D → đồng hồ thành mâm thăng bằng · Fable 9/8/8/7_",
+    "scores": {
+     "pain": 9,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-16/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-15",
+  "weekday_vi": "Chủ Nhật",
+  "letters": [
+   "S",
+   "P",
+   "R"
+  ],
+  "status": "sent",
+  "pick": "**#1 Săn Tiếng** — ở quê thành bãi săn giàu nhất, chưa ai làm, đo được tuần 1",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "S",
+    "title": "Săn Tiếng",
+    "genre": "Săn thú bằng tiếng động",
+    "source_game": "Pokémon Go",
+    "hook": "Game săn thú lấy tiếng động quanh bạn thay cho địa danh trên bản đồ, nên ở quê lại là bãi săn giàu nhất.",
+    "caption": "**#1 · SĂN TIẾNG** — Săn thú bằng tiếng động\n**Nỗi đau:** Người chơi Pokémon Go ở quê mở app ra là bản đồ trống trơn, không PokéStop, không Pokémon, muốn chơi phải chạy xe lên thị trấn.\n**Là gì:** Game săn thú lấy tiếng động quanh bạn thay cho địa danh trên bản đồ, nên ở quê lại là bãi săn giàu nhất.\n**Cách chơi:** Giơ điện thoại lên, chạm giữ nút nghe 5 giây; máy nhận ra tiếng gà gáy thì một con thú lông lửa chạy ra màn hình, vuốt lồng ném vào để bắt. Tiếng càng hiếm thú càng hiếm: ếch kêu lúc mưa đêm hay bò rống chỉ có ở quê, còn phố thì toàn còi xe.\n**USP:** Pokémon Go, Monster Hunter Now đặt thú theo bản đồ nên quê trống trơn, Skydex lấy thời tiết nên cả vùng gặp con giống nhau; ở đây mỗi góc sân có bộ tiếng riêng, và Niantic khó copy vì bản đồ địa danh là lõi game của họ.\n_S: Pokémon Go → địa danh thành tiếng động quanh bạn · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-15/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "P",
+    "title": "Xé Gói Giữa Trận",
+    "genre": "Game bài đối kháng",
+    "source_game": "Pokémon TCG Pocket",
+    "hook": "Game bài không mang deck vào trận: xé gói chính là ra đòn, nên không có deck meta.",
+    "caption": "**#2 · XÉ GÓI GIỮA TRẬN** — Game bài đối kháng\n**Nỗi đau:** Người chơi Pokémon TCG Pocket vào Ranked mùa Mega nào cũng gặp lại vài deck Mega ex như Mega Altaria ex, ván nào cũng diễn ra một kiểu, mới lượt 2 đã biết mình thua vì gì.\n**Là gì:** Game bài không mang deck vào trận: xé gói chính là ra đòn, nên không có deck meta.\n**Cách chơi:** Mỗi lượt vuốt ngang xé 1 trong 3 gói kín lộ màu hệ, kéo 1 trong 3 lá bay ra xuống sân đánh vào 20 máu địch, 2 lá kia đốt thành năng lượng. Hai gói bạn bỏ là gói đối thủ xé lượt sau, nên chọn gói là chọn thứ đưa cho họ, và lá holo hiếm rơi ra giữa trận có thể lật cả ván.\n**USP:** TCG Pocket, Marvel Snap cho mang deck dựng sẵn nên meta chỉ còn vài deck, Pack Wars của Magic mở gói xong mới đánh; ở đây mỗi lượt là một lần xé nên ván nào cũng mới, họ khó copy vì sống bằng bán thẻ ráp deck.\n_P: Pokémon TCG Pocket → mở gói thành lượt đánh · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-15/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "R",
+    "title": "Cờ Phá Sản",
+    "genre": "Cờ tỷ phú đảo luật",
+    "source_game": "Monopoly / Cờ Tỷ Phú ZingPlay",
+    "hook": "Cờ tỷ phú mà tiền về túi là tin xấu: ai tiêu sạch tiền trước thắng, không ai bị loại, ván 8 phút.",
+    "caption": "**#3 · CỜ PHÁ SẢN** — Cờ tỷ phú đảo luật\n**Nỗi đau:** Người chơi app MONOPOLY, Cờ Tỷ Phú 2 ZingPlay phá sản sau 15 phút là bị loại, ngồi xem người khác giằng co cả tiếng.\n**Là gì:** Cờ tỷ phú mà tiền về túi là tin xấu: ai tiêu sạch tiền trước thắng, không ai bị loại, ván 8 phút.\n**Cách chơi:** Mỗi lượt tung 2 xúc xắc rồi chạm chọn đi theo 1 viên hay tổng, đáp vào đất trống mà mua cho bớt tiền hoặc vào khách sạn đối thủ trả tiền thuê. Nhưng đất bạn mua sẽ thu tiền khi người khác đáp vào, nên xây khách sạn là tiêu 1.000 ngay mà cả bàn lại chọn xúc xắc để nhét 2.000 vào túi bạn.\n**USP:** Go For Broke (1965) đã đảo luật này nhưng thuần may rủi; MONOPOLY, Cờ Tỷ Phú 2, Rento loại người nghèo, và xếp hạng, quà, nâng nhân vật của họ đều thưởng làm giàu nên khó gắn chế độ tiêu tiền; ở đây chọn viên xúc xắc là ra đòn vào túi đối thủ.\n_R: Cờ tỷ phú → ai phá sản trước thì thắng · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-15/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-13",
+  "weekday_vi": "Thứ Sáu",
+  "letters": [
+   "S",
+   "R",
+   "E"
+  ],
+  "status": "sent",
+  "pick": "**#1 Khối Lộ Bài** — nỗi đau nóng (Block Blast bị tố gài khối 10/2026), MVP 2 tuần",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "S",
+    "title": "Khối Lộ Bài",
+    "genre": "Xếp khối (block puzzle)",
+    "source_game": "Block Blast / Woodoku",
+    "hook": "Block Blast chỉ đổi nguồn khối: 6 khối sắp tới nằm lộ trên băng chuyền, không ai đổi được.",
+    "caption": "**#1 · KHỐI LỘ BÀI** — Xếp khối (block puzzle)\n**Nỗi đau:** Người chơi Block Blast đang điểm cao thì bị phát hai khối không chỗ đặt, rồi bị mời xem quảng cáo hồi sinh — như bị game gài thua.\n**Là gì:** Block Blast chỉ đổi nguồn khối: 6 khối sắp tới nằm lộ trên băng chuyền, không ai đổi được.\n**Cách chơi:** Kéo khối đầu băng chuyền thả vào lưới 8×8, đầy hàng hay cột là nổ, băng chuyền nhích lên lộ thêm một khối. Thấy trước khối chữ L ba lượt sau, bạn chừa sẵn lỗ và nổ bốn hàng cùng lúc, sạch bàn.\n**USP:** Block Blast, Woodoku, Blockudoku giấu khối kế tiếp nên thua lúc nào cũng nghi bị gài; ở đây mọi khối lộ trước nên thua là do mình — họ khó copy vì tiền quảng cáo hồi sinh sống nhờ khối không đặt được.\n_S: Block Blast → khối giấu thành băng chuyền lộ trước · Fable 9/8/8/9_",
+    "scores": {
+     "pain": 9,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 9
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-13/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "R",
+    "title": "Tua Ngược",
+    "genre": "Hidden object phá án",
+    "source_game": "June's Journey / Hidden City",
+    "hook": "Hidden object không cần soi: kéo cho cả căn phòng chạy lùi và tìm đúng giây thủ phạm ra tay.",
+    "caption": "**#2 · TUA NGƯỢC** — Hidden object phá án\n**Nỗi đau:** Người chơi June's Journey trên điện thoại than càng lên level đồ càng tí hon, soi mỏi mắt, chạm trượt một li là mất điểm chính xác.\n**Là gì:** Hidden object không cần soi: kéo cho cả căn phòng chạy lùi và tìm đúng giây thủ phạm ra tay.\n**Cách chơi:** Kéo thanh thời gian sang trái, căn phòng chạy lùi: ly vỡ lành lại, người bước giật lùi. Dừng ở giây nào cũng chạm được vào người hay đồ vật để hỏi \"lúc này cầm gì\", rồi ghép hai mốc để trả lời câu như \"Ai rời phòng giữa lúc đèn tắt và lúc ly vỡ?\"; đúng 3 câu là phá án.\n**USP:** June's Journey, Hidden City làm khó bằng đồ nhỏ trong cảnh chật; Find Culprit chỉ cho tua băng từ vài camera cố định, còn ở đây chạm vào ai ở giây nào phòng cũng trả lời — video quay sẵn không làm được, muốn copy phải dựng lại cả phòng mô phỏng.\n_R: June's Journey → bắt đầu từ cuối, tua lùi · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-13/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "E",
+    "title": "Câu Cá Tắt Đèn",
+    "genre": "Câu cá thư giãn trước khi ngủ",
+    "source_game": "Fishing Clash / Touch & Sleep",
+    "hook": "Game câu cá chơi nhắm mắt, màn hình đen kịt, chỉ có rung và tiếng nước — ngủ quên thì game tự tắt.",
+    "caption": "**#3 · CÂU CÁ TẮT ĐÈN** — Câu cá thư giãn trước khi ngủ\n**Nỗi đau:** Người hay chơi một ván xếp đồ lên kệ kiểu Goods Sort trên giường cho dễ ngủ lại nằm tỉnh hơn — tắt máy rồi mà não vẫn chạy khối màu, mắt còn chói ánh màn hình.\n**Là gì:** Game câu cá chơi nhắm mắt, màn hình đen kịt, chỉ có rung và tiếng nước — ngủ quên thì game tự tắt.\n**Cách chơi:** Nằm đặt điện thoại lên ngực, vuốt lên để quăng cần; máy rung nhẹ khi cá rỉa, rung sâu và chậm khi cá to cắn thật thì chạm giữ để kéo — giật sớm một nhịp là cá sổng. Càng khuya nhịp càng thưa, và cá hiếm chỉ cắn ở những nhịp thưa cuối cùng.\n**USP:** App ngủ như Touch & Sleep cho nhắm mắt chạm nhưng không bao giờ hụt; ở đây giật sớm một nhịp là mất cá to — Fishing Clash khó copy vì sống bằng màn sáng và quảng cáo, không dám để người chơi ngủ.\n_E: Fishing Clash → bỏ hẳn hình, chỉ rung + tiếng · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-13/idea3.jpg"
+   }
+  ]
+ }
+]
