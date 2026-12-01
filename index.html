@@ -46,6 +46,11 @@ window.claude = { use: function (name) { return Promise.resolve(name !== "db" ? 
 }
 
 * { box-sizing: border-box; }
+/* Reset tối thiểu để trang chạy giống nhau trên claude.ai, Vercel và file trên máy */
+[hidden] { display: none !important; }
+html, body { margin: 0; }
+img { max-width: 100%; }
+:root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
 body {
   background: var(--bg); color: var(--ink);
   font-family: var(--font-body); font-size: 15px; line-height: 1.6;
