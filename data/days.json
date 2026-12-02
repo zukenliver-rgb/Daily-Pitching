@@ -1,5 +1,135 @@
 [
  {
+  "date": "2026-12-03",
+  "weekday_vi": "Thứ Năm",
+  "letters": [
+   "A",
+   "C",
+   "R"
+  ],
+  "status": "sent",
+  "pick": "**#2 Bóng Cứu Bàn** — kẹt bàn thành cú bắn, đúng chỗ Block Blast bán hồi sinh",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "A",
+    "title": "KHOANH LÀ GOM",
+    "genre": "Triple match 3D",
+    "source_game": "Match Factory",
+    "hook": "Triple match không nhặt từng món, mượn cử chỉ Circle to Search trên điện thoại: khoanh một vòng, bộ nào đủ 3 trong vòng là bay hết, kể cả món đang bị đè dưới đáy.",
+    "caption": "**#1 · KHOANH LÀ GOM** — Triple match 3D\n**Nỗi đau:** Người chơi Match Factory tới màn Super Hard chỉ có chưa tới 2–3 phút, mà món cuối của bộ 3 lại bị đồ khác đè lên, nhặt từng món phía trên cho tới lúc thấy nó thì đã hết giờ.\n**Là gì:** Triple match không nhặt từng món, mượn cử chỉ Circle to Search trên điện thoại: khoanh một vòng, bộ nào đủ 3 trong vòng là bay hết, kể cả món đang bị đè dưới đáy.\n**Cách chơi:** Vẽ một vòng quanh đống đồ, màn hình đếm sống \"🍎3 · 🧸2\"; thả tay thì loại nào đủ bộ 3 bay mất, loại thiếu rơi lại chỗ cũ. Mỗi nét tốn mực, nên một vòng gọn bắt trúng ba bộ cùng lúc là combo xoá nửa đống và hoàn mực.\n**USP:** Match Factory và Triple Match 3D bắt nhặt từng món vào khay, đầy khay là thua; bỏ khay là họ phải làm lại hết màn chơi và booster, còn gắn thêm \"booster khoanh\" chỉ là đồ dùng một lần.\n_A: Match Factory → nhặt từng món thành khoanh vòng · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-03/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "C",
+    "title": "BÓNG CỨU BÀN",
+    "genre": "Block puzzle + phá gạch",
+    "source_game": "Block Blast + brick breaker",
+    "hook": "Block puzzle mà kẹt bàn là lúc đã nhất: hết chỗ thì bàn nghiêng lại, bạn bắn bóng phá chính bức tường mình vừa xếp, hết bóng mới thua.",
+    "caption": "**#2 · BÓNG CỨU BÀN** — Block puzzle + phá gạch\n**Nỗi đau:** Người chơi Block Blast xếp khối 20 phút, tới lúc game phát ba khối không vừa chỗ nào là game over ngay rồi mời xem quảng cáo để hồi sinh, review than \"ads after literally every level\".\n**Là gì:** Block puzzle mà kẹt bàn là lúc đã nhất: hết chỗ thì bàn nghiêng lại, bạn bắn bóng phá chính bức tường mình vừa xếp, hết bóng mới thua.\n**Cách chơi:** Kéo khối vào bàn 8×8, xếp đủ hàng thì nổ hàng và nạp một quả bóng; khi không khối nào vừa, bàn nghiêng thành sân phá gạch, bạn kéo ná ngắm và bóng nảy phá khối mở chỗ. Chừa một rãnh dài thì một quả bóng chui vào rãnh, nảy qua lại phá cả mảng 30 ô.\n**USP:** Block Blast kiếm tiền từ quảng cáo hồi sinh lúc kẹt, nên cho bắn bóng miễn phí là tự cắt nguồn thu; Woodoku hết chỗ là hết ván, Bricks Breaker Puzzle cho sẵn tường gạch, còn ở đây tường do chính bạn xây để dẫn đường bóng.\n_C: Block Blast + phá gạch → kẹt bàn thành cú bắn · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-03/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "R",
+    "title": "ĐUA CHẬM",
+    "genre": "Đua xe vật lý",
+    "source_game": "Hill Climb Racing 2",
+    "hook": "Cuộc đua mà xe xịn nhất thua đầu tiên: ai bò tới đích sau cùng mà chưa chống chân mới thắng, nên không có gì để mua cho nhanh hơn, thắng thua chỉ nằm ở ngón cái.",
+    "caption": "**#3 · ĐUA CHẬM** — Đua xe vật lý\n**Nỗi đau:** Người chơi Hill Climb Racing 2 cày max xe rồi vẫn bị đối thủ nạp tiền vượt như đứng yên, review gọi thẳng là \"pay $20 again or die\".\n**Là gì:** Cuộc đua mà xe xịn nhất thua đầu tiên: ai bò tới đích sau cùng mà chưa chống chân mới thắng, nên không có gì để mua cho nhanh hơn, thắng thua chỉ nằm ở ngón cái.\n**Cách chơi:** Ngón cái trái giữ ga thật nhẹ, ngón cái phải giữ phanh, chiếc xe đạp bò trên con dốc hẹp và lắc lư theo tốc độ; bánh dừng hẳn là xe đổ. Hai xe bò chung một làn hẹp, chạm vai là cả hai lảo đảo; cách vạch đích 1 cm, ai chống chân trước là thua.\n**USP:** Hill Climb Racing 2 đua với ghost và bán nâng cấp động cơ, Asphalt Legends bán xe nhanh hơn, Wheelie Royale thi bốc đầu một mình; ở đây hai xe chen nhau thật trên một làn, không có chỉ số nào để mua, điều một event ghost gắn thêm không làm ra được.\n_R: Hill Climb Racing 2 → chậm nhất thắng · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-03/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "weekday_vi": "Thứ Tư",
+  "letters": [
+   "C",
+   "P",
+   "R"
+  ],
+  "status": "backfilled",
+  "pick": "**#2 Số Rơi** — số sát thương thành đạn, cho auto battle một việc để làm",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "C",
+    "title": "MẠT CHƯỢC ĐỔ",
+    "genre": "Mahjong vật lý",
+    "source_game": "Mahjong (Brainium) + rút gỗ",
+    "hook": "Mạt chược mà kẹt thì không phải lùi: chồng quân là một cái tháp có vật lý thật, rút một cặp ở chân là cả tháp sập và tự lật mặt những quân đang bị chôn.",
+    "caption": "**#1 · MẠT CHƯỢC ĐỔ** — Mahjong vật lý\n**Nỗi đau:** Người chơi Mahjong của Brainium gỡ gần hết bàn thì kẹt, không còn cặp nào mở mà cũng không biết mình đi sai từ nước nào, chỉ còn cách lùi mò hoặc chơi lại từ đầu.\n**Là gì:** Mạt chược mà kẹt thì không phải lùi: chồng quân là một cái tháp có vật lý thật, rút một cặp ở chân là cả tháp sập và tự lật mặt những quân đang bị chôn.\n**Cách chơi:** Quân nào trống một cạnh bên là rút được, kể cả ở chân tháp; chạm hai quân giống nhau để rút ra như trò rút gỗ, tháp nghiêng và quân phía trên trượt xuống. Rút một cặp chịu lực ở đáy là cả tầng trên sập, mười quân bị chôn lật mặt nằm trên bàn và cặp nào cũng rút được.\n**USP:** Mahjong của Brainium và Vita Mahjong để bàn đứng yên nên kẹt là phải lùi hay xáo; ở đây cú đổ là lượt mở bàn miễn phí do bạn chọn lúc gây ra, và cảnh tháp sập là clip người ta muốn quay.\n_C: Mahjong + rút gỗ → tháp đổ mở bàn · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-02/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "P",
+    "title": "SỐ RƠI",
+    "genre": "Idle RPG đánh boss",
+    "source_game": "AFK Journey",
+    "hook": "Idle RPG mà số sát thương không bay mất: nó rơi xuống tay bạn, gộp lại rồi ném ngược vào boss.",
+    "caption": "**#2 · SỐ RƠI** — Idle RPG đánh boss\n**Nỗi đau:** Người chơi AFK Journey, Legend of Mushroom cày màn thường đều bật auto vì đánh tay không nhanh hơn, rồi ngồi nhìn số nhảy; review App Store viết ngoài bị mời mua đồ và auto battle thì không rõ mình thực sự làm gì.\n**Là gì:** Idle RPG mà số sát thương không bay mất: nó rơi xuống tay bạn, gộp lại rồi ném ngược vào boss.\n**Cách chơi:** Anh hùng tự chém, con số trên đầu boss rơi xuống khay dưới màn hình, vuốt hai số bằng nhau vào nhau thành số gấp đôi như 2048. Chí mạng rơi số vàng gộp được với mọi số; kéo số lớn nhất ném lên boss là đúng chừng ấy sát thương, và cục \"4096\" trúng lúc boss mở giáp là vỡ thanh máu.\n**USP:** AFK Journey, Legend of Mushroom và Capybara Go! để số sát thương chỉ là hiệu ứng bay qua; ở đây chính con số là đạn, nên muốn copy họ phải làm lại cả hệ chiến đấu chứ không phải một bản update.\n_P: AFK Journey → số sát thương thành đạn · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-02/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "R",
+    "title": "CẦM BÀI ĐỊCH",
+    "genre": "Card battler 1v1",
+    "source_game": "Clash Royale",
+    "hook": "Nạp tiền nâng deck bao nhiêu thì hết hiệp 1 đối thủ cầm đúng deck đó đánh lại bạn: mỗi trận hai hiệp, hai người đổi bộ bài cho nhau.",
+    "caption": "**#3 · CẦM BÀI ĐỊCH** — Card battler 1v1\n**Nỗi đau:** Người chơi Clash Royale có tháp cấp 11 bị ghép với tháp cấp 15, chưa kịp ra bài đã thua vì đối thủ nạp tiền nâng cấp thẻ.\n**Là gì:** Nạp tiền nâng deck bao nhiêu thì hết hiệp 1 đối thủ cầm đúng deck đó đánh lại bạn: mỗi trận hai hiệp, hai người đổi bộ bài cho nhau.\n**Cách chơi:** Kéo thẻ vào 3 làn để đẩy quân về tháp đối thủ, mỗi hiệp 90 giây; còi giữa trận vang lên, hai tay bài bay chéo qua màn hình và bạn cầm deck của người kia đánh lại chính deck của mình. Deck combo 3 lá phải ra đúng nhịp, vào tay người lạ chỉ là 8 lá rời rạc, nên ai hiểu deck mình hơn thì thắng.\n**USP:** Clash Royale có Mirror Battles phát hai bên cùng một deck, Hearthstone từng đổi deck đầu trận trong một Tavern Brawl 6 ngày; ở đây bạn tự dựng deck rồi phải đánh lại chính nó, luật họ khó đưa vào đấu hạng vì cấp thẻ đã bán thành quà cho đối thủ.\n_R: Clash Royale → hiệp 2 cầm deck đối thủ · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-02/idea3.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-01",
   "weekday_vi": "Thứ Ba",
   "letters": [
