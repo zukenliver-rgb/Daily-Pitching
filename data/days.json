@@ -265,6 +265,104 @@
   ]
  },
  {
+  "date": "2026-11-26",
+  "weekday_vi": "Thứ Năm",
+  "letters": [
+   "A",
+   "C",
+   "P"
+  ],
+  "status": "backfilled",
+  "pick": "**#1 Xả Chuỗi** — ý duy nhất qua cả 4 ngưỡng: thứ tự gỡ thành đề bài thật",
+  "notes": [
+   "Chữ A, P: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "C",
+    "title": "XẢ CHUỖI",
+    "genre": "Giải đố gỡ mũi tên",
+    "source_game": "Arrows – Puzzle Escape + Lightbot",
+    "hook": "Gỡ mũi tên mà chạm không làm sợi nào bay: đánh số 15 sợi, bấm Chạy một lần, cả bó bung nối đuôi như pháo dây, kiểu xếp lệnh rồi bấm Run của Lightbot.",
+    "caption": "**#1 · XẢ CHUỖI** — Giải đố gỡ mũi tên\n**Nỗi đau:** Người chơi Arrows – Puzzle Escape gặp bàn mũi tên dày sát nhau thì chạm nhầm sợi bên cạnh, mất tim dù nước định đi là đúng.\n**Là gì:** Gỡ mũi tên mà chạm không làm sợi nào bay: đánh số 15 sợi, bấm Chạy một lần, cả bó bung nối đuôi như pháo dây, kiểu xếp lệnh rồi bấm Run của Lightbot.\n**Cách chơi:** Chạm mũi tên là nó sáng lên, gắn số và hiện vệt đường bay, chạm nhầm thấy ngay, chạm lại là bỏ; bấm Chạy, các sợi bay theo số ra cửa mép bàn. Sợi không ra được thì lao hết đường rồi nằm lại chắn lối, nên đánh số sai thứ tự là tự xây tường; mỗi màn chỉ 3 lần Chạy.\n**USP:** Trong Arrows – Puzzle Escape và Arrow Cube Escape gỡ sợi nào trước cũng không hỏng bàn nên chỉ thử mắt và tay; ở đây sợi bay sai lúc nằm lại chắn chính bạn, thứ tự mới là đề bài, thưởng bằng cú bung liên hoàn.\n_C: Arrows + Lightbot → đánh số rồi bấm chạy · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-26/idea2.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "weekday_vi": "Thứ Tư",
+  "letters": [
+   "R",
+   "C",
+   "S"
+  ],
+  "status": "backfilled",
+  "pick": "**#2 Đẩy Khỏi Cầu** — chuột hất khổng lồ 150% khỏi cầu, khoảnh khắc đáng quay clip nhất",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "R",
+    "title": "CHẤM ĐỎ",
+    "genre": "Lẩn trốn giữa đám đông",
+    "source_game": "Hitman (PS5/Xbox) / Sniper 3D",
+    "hook": "Game bắn tỉa mà bạn là người trong ống ngắm: ván nào bạn cũng là kẻ giả vờ giữa 40 người qua đường, chấm đỏ dừng trên đầu vẫn phải xếp hàng mua kem như không.",
+    "caption": "**#1 · CHẤM ĐỎ** — Lẩn trốn giữa đám đông\n**Nỗi đau:** Người chơi Among Us chỉ được hồi hộp giả vờ vô tội khi làm Kẻ Giả Mạo, mà có người làm phi hành viên 16 ván liền chưa tới lượt, game văng còn bị khoá chờ 120 phút.\n**Là gì:** Game bắn tỉa mà bạn là người trong ống ngắm: ván nào bạn cũng là kẻ giả vờ giữa 40 người qua đường, chấm đỏ dừng trên đầu vẫn phải xếp hàng mua kem như không.\n**Cách chơi:** Kéo ngón tay theo dòng người tới cửa ra trong 60 giây; chấm laser đỏ lướt khắp quảng trường, ai chạy hay đi ngược dòng thì thanh nghi ngờ trên đầu đầy dần. Chấm đỏ sắp tới thì chạm người cạnh bạn cho họ vấp ngã, chấm đỏ dừng soi họ 3 giây để bạn rảo bước.\n**USP:** Among Us mỗi phòng chỉ 1–3 người được giả vờ và phải đủ phòng người thật, Sniper 3D chỉ cho ngồi sau ống ngắm; ở đây ván nào cũng tới lượt bạn, chơi một mình, tay súng máy soi theo đúng luật hiện trên màn hình nên thua là biết vì sao.\n_R: Hitman → tay súng thành mục tiêu · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-25/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "C",
+    "title": "ĐẨY KHỎI CẦU",
+    "genre": "Đấu bài đặt quân",
+    "source_game": "Super Smash Bros. Ultimate (Switch) + Clash Royale",
+    "hook": "Đấu bài kiểu Clash Royale mà không có thanh máu: trúng đòn chỉ tăng % như Smash Bros, quân chỉ chết khi bị hất khỏi cầu, nên con chuột giá 1 năng lượng tiễn được con khổng lồ.",
+    "caption": "**#2 · ĐẨY KHỎI CẦU** — Đấu bài đặt quân\n**Nỗi đau:** Người chơi Clash Royale lên cao là gặp cả bộ bài cấp 16, lỡ có một lá cấp 16 là ghép trận không nương tay, và đặt quân khéo mấy cũng thua vì quân địch trâu hơn theo chỉ số.\n**Là gì:** Đấu bài kiểu Clash Royale mà không có thanh máu: trúng đòn chỉ tăng % như Smash Bros, quân chỉ chết khi bị hất khỏi cầu, nên con chuột giá 1 năng lượng tiễn được con khổng lồ.\n**Cách chơi:** Kéo lá bài thả quân lên cây cầu hẹp nối hai cổng thành; quân hai bên húc nhau, % trên đầu tăng dần, % càng cao càng văng xa. Con chuột húc chéo trúng con khổng lồ 150% ở mép cầu là nó bay khỏi màn hình, quệt luôn hai quân phía sau xuống vực.\n**USP:** Clash Royale và Badland Brawl thắng bằng bào máu trụ nên cấp bài quyết định; ở đây không có máu để bào, quân to chỉ nặng hơn chứ không bất tử, và muốn copy phải cân lại hơn 100 lá theo khối lượng chứ không chỉ bật chế độ giới hạn cấp.\n_C: Smash Bros + Clash Royale → thanh máu thành % văng · Fable 9/8/9/7_",
+    "scores": {
+     "pain": 9,
+     "usp": 8,
+     "wow": 9,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-25/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "S",
+    "title": "XE LẮP DỌC ĐƯỜNG",
+    "genre": "Đua kart",
+    "source_game": "Mario Kart World (Switch 2)",
+    "hook": "Đua kart mà hộp vật phẩm không cho đạn mà cho cánh, bánh xích hay lò xo lắp vào chính xe bạn, và chỉ xe có đúng món mới qua được lối tắt.",
+    "caption": "**#3 · XE LẮP DỌC ĐƯỜNG** — Đua kart\n**Nỗi đau:** Người chơi KartRider Rush+ đang thứ hai trúng đồ ném lúc không có khiên là rơi xuống chót, ở Mario Kart World đang dẫn đầu trúng mai rùa xanh là khựng giữa dốc: thua vì hộp, không vì tay lái.\n**Là gì:** Đua kart mà hộp vật phẩm không cho đạn mà cho cánh, bánh xích hay lò xo lắp vào chính xe bạn, và chỉ xe có đúng món mới qua được lối tắt.\n**Cách chơi:** Kéo ngón tay để lái và drift; trước mỗi lối tắt có một hộp lộ sẵn hình món, xe nào chạm trước thì mọc ngay món đó. Hai xe cùng lao vào hộp cánh trước vực thì xe giật được lượn qua, xe hụt vòng đường dài, mà xe chỉ có 3 chỗ lắp nên lắp mới là phải tháo cũ.\n**USP:** KartRider Rush+ hoặc cho ném đồ hoặc chẳng có gì để nhặt, Shape Shifter: Shifting Race thì xe nào cũng chạm là đổi dạng nên chẳng ai phải giành; ở đây 6 xe giành từng hộp trước lối tắt, 3 chỗ lắp buộc bạn chọn mang gì, và không ai ném được gì vào bạn.\n_S: Mario Kart → vật phẩm ném thành phụ tùng lắp xe · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-25/idea3.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-11-24",
   "weekday_vi": "Thứ Ba",
   "letters": [
@@ -391,6 +489,121 @@
     },
     "image_id": null,
     "image_url": "images/2026-11-23/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "weekday_vi": "Chủ Nhật",
+  "letters": [
+   "S",
+   "R",
+   "A"
+  ],
+  "status": "backfilled",
+  "pick": "**#2 Xúc Xắc Gian** — đạt cả 4 ngưỡng, wow 9 cao nhất ngày, nỗi đau khớp chữ review",
+  "notes": [
+   "Chữ A: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "S",
+    "title": "THÁP KÍNH",
+    "genre": "Mahjong ghép cặp",
+    "source_game": "Vita Mahjong",
+    "hook": "Mahjong giữ nguyên luật, chỉ thay quân đục bằng quân kính: thấy luôn quân bên dưới, nên cặp nào sắp chôn cặp nào hiện ra ngay lúc bạn gỡ.",
+    "caption": "**#1 · THÁP KÍNH** — Mahjong ghép cặp\n**Nỗi đau:** Người chơi Vita Mahjong gỡ gần hết tháp thì bàn hết quân đi được, lượt xáo có hạn, và không biết mình đã sai từ cặp nào.\n**Là gì:** Mahjong giữ nguyên luật, chỉ thay quân đục bằng quân kính: thấy luôn quân bên dưới, nên cặp nào sắp chôn cặp nào hiện ra ngay lúc bạn gỡ.\n**Cách chơi:** Chạm hai quân giống nhau đang trống để gỡ; mỗi quân kính cho thấy rõ quân ngay dưới nó, chạm giữ thì thấy tiếp tầng sâu hơn. Gỡ sai một cặp là quân nằm dưới đổi viền đỏ \"đã chôn\" ngay nước đó, lùi một nước là sửa, sạch tháp không lùi lần nào mới được 3 sao.\n**USP:** Vita Mahjong và Mahjong: Matching Games giấu quân bị đè rồi phát gợi ý, xáo khi bạn kẹt, có app đổi bằng quảng cáo; ở đây thấy hết nên không cần gợi ý, và họ khó thêm kính vì cả bộ gợi ý, xáo kèm quảng cáo thưởng sẽ hết lý do tồn tại.\n_S: Vita Mahjong → quân đục thành quân kính · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-22/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "R",
+    "title": "XÚC XẮC GIAN",
+    "genre": "Cờ cá ngựa lén lút",
+    "source_game": "Ludo King",
+    "hook": "Cờ cá ngựa không còn số do máy đổ: bạn là chính xúc xắc, chọn số cho cả bàn để đưa một nhà về đích mà không để ai nghi.",
+    "caption": "**#2 · XÚC XẮC GIAN** — Cờ cá ngựa lén lút\n**Nỗi đau:** Người chơi Ludo King thua khoảng 10 ván liền thì hết tin xúc xắc ngẫu nhiên: review viết \"rigged\", \"the dice script\".\n**Là gì:** Cờ cá ngựa không còn số do máy đổ: bạn là chính xúc xắc, chọn số cho cả bàn để đưa một nhà về đích mà không để ai nghi.\n**Cách chơi:** Mỗi lượt bạn chạm 1 trong 6 mặt cho nhà đang đi, quân máy tự đi nước tốt nhất; dưới mỗi nhà là bảng đếm số lần được 6 và thanh \"Nghi\". Cho Vàng số 6 hai lượt liền là thanh Nghi của ba nhà kia dâng, đầy một thanh là cả bàn lật xúc xắc, bạn thua; nên đôi khi phải cho Đỏ số 6 cho ra vẻ công bằng, dù nó đá quân Vàng.\n**USP:** Ludo King và Ludo Club bắt bạn nhận con số do máy đổ; ở đây bạn là xúc xắc, may rủi thành câu đố gian mà không bị bắt, họ không thêm được vì cả game đứng trên xúc xắc ngẫu nhiên.\n_R: Ludo King → người đổ xúc xắc thành chính xúc xắc · Fable 8/8/9/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 9,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-22/idea2.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-21",
+  "weekday_vi": "Thứ Bảy",
+  "letters": [
+   "S",
+   "A",
+   "M"
+  ],
+  "status": "backfilled",
+  "pick": "**#3 NHÀ MỖI SÁNG** — nỗi đau có bằng chứng mạnh nhất, prototype lưới 3×5 dựng trong 2 tuần",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "S",
+    "title": "HŨ LỘ SỐ",
+    "genre": "Xây làng, đột kích",
+    "source_game": "Coin Master + Buckshot Roulette",
+    "hook": "Vẫn xây làng, tấn công, đột kích như Coin Master, chỉ thay vòng quay bằng hũ 8 viên lộ số như ổ đạn Buckshot Roulette: biết còn mấy viên mỗi loại, chỉ không biết thứ tự.",
+    "caption": "**#1 · HŨ LỘ SỐ** — Xây làng, đột kích\n**Nỗi đau:** Người chơi Coin Master cược mù: không biết lượt quay sau ra gì, tăng cược là hết lượt, 70 lượt chưa xây xong làng, thua chỉ biết đổ xui.\n**Là gì:** Vẫn xây làng, tấn công, đột kích như Coin Master, chỉ thay vòng quay bằng hũ 8 viên lộ số như ổ đạn Buckshot Roulette: biết còn mấy viên mỗi loại, chỉ không biết thứ tự.\n**Cách chơi:** Chạm hũ là rút một viên Xu, Tấn công, Đột kích hay Trống, bảng đếm trừ ngay, như \"còn 3: 2 Đột kích, 1 Trống\". Hũ còn toàn viên ngon thì kéo cược lên x10 rồi rút, còn toàn viên trống thì cược x1 cho qua, hết 8 viên hũ nạp lại.\n**USP:** Coin Master và Dice Dreams sống nhờ bán lượt quay giấu tỉ lệ, cho đếm là mất cảm giác suýt trúng nên khó copy; ở đây thắng nhờ đếm giỏi, và pha dồn x10 vào viên cuối chắc chắn là Đột kích là clip đáng khoe.\n_S: Coin Master → vòng quay thành hũ đếm được · Fable 8/8/8/9_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 9
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-21/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "A",
+    "title": "MỘT NÉT TƯỜNG",
+    "genre": "Xây lâu đài",
+    "source_game": "Tiny Glade (vs Minecraft / Townscaper)",
+    "hook": "Xây lâu đài kiểu \"vẽ là xây\" của Tiny Glade: một nét ngón tay là cả bức tường có gạch, cửa sổ, dây leo.",
+    "caption": "**#2 · MỘT NÉT TƯỜNG** — Xây lâu đài\n**Nỗi đau:** Người mê xây trong Minecraft trên điện thoại phải chạm đặt từng khối một, bức tường dài là hàng chục cú chạm, nên xây ở chế độ sáng tạo khó và chậm hơn hẳn máy tính.\n**Là gì:** Xây lâu đài kiểu \"vẽ là xây\" của Tiny Glade: một nét ngón tay là cả bức tường có gạch, cửa sổ, dây leo.\n**Cách chơi:** Kéo ngón một đường cong là tường đá mọc theo nét, hai nét giao nhau thành tháp canh, vuốt lên tường là nhà cao thêm tầng, tự có mái. Mỗi ván là lá thư 3 phút của dân làng như \"cầu qua suối cho đàn vịt\": vịt đi qua được cầu là xong thư, càng ít nét càng nhiều sao.\n**USP:** Minecraft và Townscaper xây trên khối và ô lưới nên không thêm được nét vẽ tự do bằng một bản update, Tiny Glade chỉ có trên PC và không có mục tiêu; ở đây lâu đài mọc theo ngón tay, cảnh đáng quay clip.\n_A: Tiny Glade → vẽ chuột thành vẽ ngón, ván 3 phút · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-21/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "M",
+    "title": "NHÀ MỖI SÁNG",
+    "genre": "Giải đố bốc phòng",
+    "source_game": "Blue Prince",
+    "hook": "Blue Prince thu còn 3 phút: mỗi sáng một căn nhà 15 phòng trống, mở cửa nào bạn tự bốc phòng đặt sau cửa đó, và cả thế giới bốc chung một chồng lá.",
+    "caption": "**#3 · NHÀ MỖI SÁNG** — Giải đố bốc phòng\n**Nỗi đau:** Người chơi Blue Prince hết bước khi còn cách đích hai phòng, cả ngày chơi mất trắng, rồi bốc xui năm sáu ngày toàn ngõ cụt.\n**Là gì:** Blue Prince thu còn 3 phút: mỗi sáng một căn nhà 15 phòng trống, mở cửa nào bạn tự bốc phòng đặt sau cửa đó, và cả thế giới bốc chung một chồng lá.\n**Cách chơi:** Chạm một cánh cửa, 3 lá phòng hiện ra, bạn kéo một lá vào ô; mỗi phòng có cửa theo hướng riêng và hiệu ứng như +3 bước hay chìa khoá. Đề nào cũng có đường lên nóc trong 20 bước, xong là khoe lưới 3×5 ô màu kèm \"17/20 bước\" rồi xem đường đi 14 bước của người giỏi nhất.\n**USP:** Blue Prince là truyện bí ẩn hàng chục giờ, không cắt còn 3 phút được, Wordle của NYT Games có đề chung mỗi sáng nhưng không bốc phòng; ở đây ai cũng bốc cùng lá nên thua là do đi sai, không do xui.\n_M: Blue Prince → dinh thự thu còn nhà 3 phút · Fable 9/8/8/9_",
+    "scores": {
+     "pain": 9,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 9
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-21/idea3.jpg"
    }
   ]
  },
@@ -735,6 +948,71 @@
     },
     "image_id": null,
     "image_url": "images/2026-11-15/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-14",
+  "weekday_vi": "Thứ Bảy",
+  "letters": [
+   "A",
+   "E",
+   "M"
+  ],
+  "status": "backfilled",
+  "pick": "**#1 Đỡ Đòn** — trùm mạnh gấp mười vẫn chết nếu đỡ chuẩn, không bán lực chiến",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "A",
+    "title": "ĐỠ ĐÒN",
+    "genre": "Roguelike một ngón",
+    "source_game": "Capybara Go!",
+    "hook": "Roguelike một ngón như Capybara Go! nhưng không bán lực chiến: chạm đúng nhịp là đỡ được mọi đòn, nên đỡ chuẩn chín đòn là hạ được trùm mạnh gấp mười.",
+    "caption": "**#1 · ĐỠ ĐÒN** — Roguelike một ngón\n**Nỗi đau:** Người chơi Capybara Go! qua vài chương là gặp quái chỉ số cao vọt; trận tự đánh nên thua y hệt mỗi lần, muốn qua chỉ còn xem cả núi quảng cáo hoặc nạp tiền.\n**Là gì:** Roguelike một ngón như Capybara Go! nhưng không bán lực chiến: chạm đúng nhịp là đỡ được mọi đòn, nên đỡ chuẩn chín đòn là hạ được trùm mạnh gấp mười.\n**Cách chơi:** Nhân vật tự đi tự chém; quái giương vũ khí thì vòng sáng co dần quanh nó, chạm đúng lúc vòng khép là đỡ trọn, còn vòng đỏ là đòn giả, chạm vào là mất chuỗi. Đỡ chuẩn ba đòn liền là phản đòn gấp ba; kỹ năng chọn sau mỗi trận đổi luật đỡ, như đỡ để hồi máu hay bật đòn sang quái bên cạnh.\n**USP:** Capybara Go! và Legend of Mushroom để trận tự đánh theo lực chiến, Dark Tap RPG có chạm đúng nhịp nhưng vẫn bắt nâng công, thủ, đồ; ở đây đỡ chuẩn là thắng, thứ Capybara Go! khó thêm vì nó làm lực chiến họ bán mất giá.\n_A: Capybara Go! → trận tự đánh thành chạm đỡ đòn · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-14/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "E",
+    "title": "BẾN XE NGÀY TẾT",
+    "genre": "Giải đố gỡ đám đông",
+    "source_game": "Bus Fever – Car Parking Jam",
+    "hook": "Game kẹt xe buýt bỏ hẳn ô đỗ: bến là đám đông 300 người tí hon đủ màu về quê ăn Tết, mỗi lúc chỉ một xe cập bến, gọi đúng màu là người màu đó tự len ra lên xe.",
+    "caption": "**#2 · BẾN XE NGÀY TẾT** — Giải đố gỡ đám đông\n**Nỗi đau:** Người chơi Bus Fever gỡ tới chiếc xe cuối thì hết ô đỗ, thua ngay sát đích, phải bỏ xu mua thêm ô, mà sang màn sau ô vừa mua lại bị khoá.\n**Là gì:** Game kẹt xe buýt bỏ hẳn ô đỗ: bến là đám đông 300 người tí hon đủ màu về quê ăn Tết, mỗi lúc chỉ một xe cập bến, gọi đúng màu là người màu đó tự len ra lên xe.\n**Cách chơi:** Chạm một xe trong bãi, xe chạy vào bến và đám đông cùng màu ùa ra như nước, ai bị màu khác chắn đường thì đứng yên. Số ghế vừa đủ số người nên xe chạy thiếu ghế là có người lỡ chuyến và mất sao; phải gọi đúng thứ tự để đám đông tách màu, mở lối cho nhau, sai thì đi lại nước miễn phí.\n**USP:** Bus Fever và Bus Crowd bắt xe vào vài ô chờ, Color Puzzle Jam kẹt bãi là thua luôn; ở đây không có ô đỗ nào để thua hay để bán, thứ Bus Fever khó bỏ vì ô đỗ vừa là độ khó vừa là thứ họ bán thêm từng màn.\n_E: Bus Fever → bỏ ô đỗ · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-14/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "M",
+    "title": "MỘT VÁN CẢ PHỐ",
+    "genre": "Idle arcade",
+    "source_game": "Pizza Ready!",
+    "hook": "Nén cả hành trình từ xe đẩy tới chuỗi tiệm vào một ván 3 phút không quảng cáo chen ngang; ván nào cũng xuất phát ngang nhau, thứ mang sang là bí quyết bạn chọn chứ không phải tiền phải cày.",
+    "caption": "**#3 · MỘT VÁN CẢ PHỐ** — Idle arcade\n**Nỗi đau:** Người chơi Pizza Ready mở tiệm mới thì tiền tiệm cũ không mang sang, phải cày lại hoặc xem quảng cáo liên tục; có người xoá game vì xem quảng cáo lâu hơn chơi.\n**Là gì:** Nén cả hành trình từ xe đẩy tới chuỗi tiệm vào một ván 3 phút không quảng cáo chen ngang; ván nào cũng xuất phát ngang nhau, thứ mang sang là bí quyết bạn chọn chứ không phải tiền phải cày.\n**Cách chơi:** Kéo ngón cái chạy giữa lò và quầy giao bánh; đủ tiền là một ô sáng dưới chân, bước qua là mọc thêm lò, chi nhánh. 10 giây cuối giờ cao điểm: mọi ô nâng cấp cùng sáng, chạy một vòng là cả phố bật đèn thành tiệm bạn.\n**USP:** Pizza Ready bắt cày lại mỗi tiệm mới, Food Fever và Conveyor Rush xây quán qua nhiều ngày và cả ba bán gói gỡ quảng cáo; ở đây mỗi ván xoá về xe đẩy và mọi con số dựng cho 3 phút, thứ họ khó copy vì phải bỏ tiến trình nhiều ngày đang bán gói tăng tốc.\n_M: Pizza Ready → thu cả hành trình vào một ván · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-11-14/idea3.jpg"
    }
   ]
  },
