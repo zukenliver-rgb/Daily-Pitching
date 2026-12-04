@@ -1,5 +1,70 @@
 [
  {
+  "date": "2026-12-04",
+  "weekday_vi": "Thứ Sáu",
+  "letters": [
+   "P",
+   "S",
+   "C"
+  ],
+  "status": "sent",
+  "pick": "**#3 Domino Giữ Thành** — một nét vẽ, một cú chạm, prototype 2–4 tuần",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "P",
+    "title": "Bỏ Bài Là Đòn",
+    "genre": "Poker Hold'em đối kháng",
+    "source_game": "Texas Hold'em (Zynga Poker)",
+    "hook": "Hold'em mà bỏ bài chưa phải là hết: bạn giữ lại một lá, và lá đó là một nước đánh.",
+    "caption": "**#1 · BỎ BÀI LÀ ĐÒN** — Poker Hold'em đối kháng\n**Nỗi đau:** Người chơi Zynga Poker cầm bài xấu thì bỏ ngay từ lúc chia, rồi ngồi nhìn điện thoại chờ cả bàn đánh xong mới được chơi tiếp.\n**Là gì:** Hold'em mà bỏ bài chưa phải là hết: bạn giữ lại một lá, và lá đó là một nước đánh.\n**Cách chơi:** Bấm Fold, trả 1 big blind để giữ lại 1 lá và đặt cửa một người còn trong ván; người đó thắng thì bạn nhận 10% pot. Sau flop hoặc turn, ai bỏ bài kéo lá của mình đè lên một lá chung trước thì được, mỗi ván chỉ một lần đè, nên lá cơ thứ tư của người đang chờ thùng có thể thành lá bích của bạn.\n**USP:** Zoom của PokerStars và Rush & Cash của GGPoker cho bạn bỏ bài để chạy sang bàn khác; ở đây bạn ở lại và vẫn đổi được kết quả, điều họ khó thêm vì đè bài chung phá luật Hold'em chuẩn mà giải đấu của họ dựa vào.\n_P: Texas Hold'em → bỏ bài thành đòn đè bài chung · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-04/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "S",
+    "title": "Gió Đối Thủ",
+    "genre": "Golf PvP 1v1",
+    "source_game": "Golf Clash",
+    "hook": "Golf 1v1 giữ nguyên mọi thứ, chỉ thay gió của máy bằng gió do chính đối thủ thổi, ai thổi bạn thấy rõ.",
+    "caption": "**#2 · GIÓ ĐỐI THỦ** — Golf PvP 1v1\n**Nỗi đau:** Người chơi Golf Clash lên hạng cao gặp gió mạnh phải mở bảng tra gió hoặc app Clash Caddie để tính lệch mấy vòng, hỏng lại ngờ gió \"bị chỉnh\" để ép mua bóng chống gió.\n**Là gì:** Golf 1v1 giữ nguyên mọi thứ, chỉ thay gió của máy bằng gió do chính đối thủ thổi, ai thổi bạn thấy rõ.\n**Cách chơi:** Kéo lùi để lấy lực rồi thả cho bóng bay về cờ; mỗi người có 3 cơn gió cả trận, hiện ở góc màn hình. Khi bóng đối thủ đang bay qua hồ nước, bạn vuốt một nét là cơn gió thổi theo đúng hướng nét vuốt, nên bạn đánh an toàn khi họ còn gió và đánh liều khi họ đã tiêu hết.\n**USP:** Golf Clash và Golf Rival để gió là con số của hệ thống rồi bán bóng chống gió; ở đây gió là ván tâm lý giữa hai người, không món đồ nào giảm được, thứ họ khó copy vì bóng chống gió là món họ bán trong mọi bundle.\n_S: Golf Clash → gió máy thành gió đối thủ · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-04/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "C",
+    "title": "Domino Giữ Thành",
+    "genre": "Tower defense × domino",
+    "source_game": "TDS - Tower Destiny Survive / Kingdom Rush + domino",
+    "hook": "Thủ thành không có tháp: vẽ một nét là thành hàng domino, chạm đúng giây là cả tốp quái bẹp theo dây chuyền.",
+    "caption": "**#3 · DOMINO GIỮ THÀNH** — Tower defense × domino\n**Nỗi đau:** Người chơi TDS - Tower Destiny Survive đặt xong tháp là gần như không còn việc gì trong lúc đợt quái chạy, chỉ ngồi xem tháp tự bắn tới hết đợt.\n**Là gì:** Thủ thành không có tháp: vẽ một nét là thành hàng domino, chạm đúng giây là cả tốp quái bẹp theo dây chuyền.\n**Cách chơi:** Kéo ngón tay vẽ dãy domino lên đoạn đường muốn giữ, mỗi đợt 40 quân, quái tới thì chạm quân đầu để cả dãy đổ đè bẹp cả tốp. Đợt có 3 tốp nên dãy vừa đổ phải vuốt ngược dựng lại kịp tốp sau, và phải chạm trước khi con khiên đi đầu húc đổ dãy của bạn.\n**USP:** TDS và Kingdom Rush để tháp gây gần hết sát thương, Draw Defense cho mỗi nét rơi một lần rồi mất; ở đây không có tháp, sát thương đến từ dãy bạn vẽ, giây bạn chạm và lúc bạn dựng lại.\n_C: TDS + domino → hàng domino thay tháp · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-04/idea3.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-03",
   "weekday_vi": "Thứ Năm",
   "letters": [
