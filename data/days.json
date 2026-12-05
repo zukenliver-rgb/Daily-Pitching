@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-05",
+  "weekday_vi": "Thứ Bảy",
+  "letters": [
+   "R",
+   "P",
+   "A"
+  ],
+  "status": "sent",
+  "pick": "**#1 Từ Dò** — từ thừa thành gợi ý, Wordscapes phải bỏ cả kinh tế xu mới copy được",
+  "notes": [
+   "Chữ R: chưa có ý qua Fable hôm nay",
+   "Chữ A: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "P",
+    "title": "Từ Dò",
+    "genre": "Word puzzle ô chữ",
+    "source_game": "Wordscapes",
+    "hook": "Wordscapes gặp Wordle: từ thừa không đổi ra xu mà bay lên lưới tô xanh chữ đúng chỗ, nên vốn từ của bạn chính là gợi ý.",
+    "caption": "**#1 · TỪ DÒ** — Word puzzle ô chữ\n**Nỗi đau:** Người chơi Wordscapes kẹt một từ thì mỗi gợi ý tốn 100 xu, trong khi cả chặng 16 màn gom từ thừa và thưởng chỉ được khoảng 105 xu, tức đúng một gợi ý.\n**Là gì:** Wordscapes gặp Wordle: từ thừa không đổi ra xu mà bay lên lưới tô xanh chữ đúng chỗ, nên vốn từ của bạn chính là gợi ý.\n**Cách chơi:** Vuốt nối chữ trên vòng tròn như Wordscapes, ra từ thừa thì kéo thả nó vào một hàng còn trống: thả TRAM vào hàng 5 ô của từ GRAPE thì R và A cắm vào ô 2 và 3. Mỗi từ thừa chỉ dò được một hàng do bạn chọn, nên kẹt từ cuối bạn cân nhắc vuốt từ nào, thả vào đâu để lộ nhiều chữ nhất.\n**USP:** Wordscapes và Word Trip bán gợi ý bằng xu, Words of Wonders bán bằng đá quý, nên từ thừa chỉ là vụn tiền; muốn copy, họ phải bỏ cả nền kinh tế gợi ý và làm lại màn.\n_P: Wordscapes → từ thừa thành phép dò · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-05/idea1.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "weekday_vi": "Thứ Sáu",
   "letters": [
