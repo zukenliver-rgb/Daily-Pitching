@@ -1,5 +1,120 @@
 [
  {
+  "date": "2026-12-07",
+  "weekday_vi": "Thứ Hai",
+  "letters": [
+   "A",
+   "R",
+   "E"
+  ],
+  "status": "sent",
+  "pick": "**#2 Mồi Câu** — cá trê há miệng đáng quay clip, prototype một hồ làm được ngay",
+  "notes": [
+   "Chữ A: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "R",
+    "title": "Mồi Câu",
+    "genre": "Câu cá hành động",
+    "source_game": "Fishing Clash",
+    "hook": "Game câu cá đảo trình tự: Fishing Clash bắt đầu khi cá đã cắn, còn ở đây cả ván là đoạn trước khi cắn, bạn là con mồi và cá to nhất hồ chỉ cắn mồi biết diễn.",
+    "caption": "**#2 · MỒI CÂU** — Câu cá hành động\n**Nỗi đau:** Người chơi Fishing Clash tới sự kiện tuần phải bỏ khoảng 10 đô mua đúng cần và mồi mới có cửa bắt con cá của sự kiện, tay khéo cỡ nào cũng không thay được món đồ đó.\n**Là gì:** Game câu cá đảo trình tự: Fishing Clash bắt đầu khi cá đã cắn, còn ở đây cả ván là đoạn trước khi cắn, bạn là con mồi và cá to nhất hồ chỉ cắn mồi biết diễn.\n**Cách chơi:** Kéo ngón tay lái con mồi lượn trong hồ; giật ngắn thì mồi giả cá con bị thương, cá quanh đó quay đầu bám theo. Cá nhỏ đớp trước là mất mồi và hết ván, nên bạn né lũ cá con, dụ con cá trê khổng lồ ra khỏi hang rồi đứng im đúng lúc nó há miệng, dây giật và nó lên bờ.\n**USP:** Fishing Clash, Fishing Blitz! bán cần và mồi theo cấp; Ridiculous Fishing cho lái lưỡi câu nhưng là để né cá mà lặn sâu; ở đây bạn diễn để dụ đúng một con, nên thứ đáng bán là hồ mới chứ không phải cần câu.\n_R: Fishing Clash → cả ván là đoạn trước khi cá cắn · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-07/idea2.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "E",
+    "title": "Gạch Chân",
+    "genre": "Truyện trinh thám tương tác",
+    "source_game": "Choices: Stories You Play",
+    "hook": "Truyện trinh thám tương tác không có bảng lựa chọn: mỗi trang bạn chỉ được gạch chân một chỗ, và thám tử chỉ để ý đúng chỗ đó.",
+    "caption": "**#3 · GẠCH CHÂN** — Truyện trinh thám tương tác\n**Nỗi đau:** Người đọc Choices năm 2025 than cảnh kim cương bị lặng lẽ nâng giá từ 20 lên 30, nên tới đoạn hay nhất lựa chọn mình muốn lại phải trả tiền.\n**Là gì:** Truyện trinh thám tương tác không có bảng lựa chọn: mỗi trang bạn chỉ được gạch chân một chỗ, và thám tử chỉ để ý đúng chỗ đó.\n**Cách chơi:** Đọc trang như trên Kindle rồi miết ngón tay gạch một cụm chữ: gạch \"vết bùn trên giày ông quản gia\" thì thám tử cúi xuống soi giày, gạch nhầm chỗ không có gì thì cô bỏ lỡ và truyện vẫn đi tiếp. Chỗ bạn gạch dồn thành bảng nghi phạm cuối chương: đọc kỹ bắt đúng, đọc lướt bắt nhầm.\n**USP:** Choices, Episode bán từng lựa chọn nên không bỏ được bảng giá; Choice of Games bán theo truyện nhưng vẫn bày lựa chọn thành nút, mà bày \"soi giày quản gia\" thành nút là lộ hung thủ; ở đây manh mối ẩn trong câu văn, mua truyện một lần, không có kim cương.\n_E: Choices → bỏ bảng lựa chọn, chỉ còn gạch chân · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-07/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "weekday_vi": "Chủ Nhật",
+  "letters": [
+   "E",
+   "R",
+   "P"
+  ],
+  "status": "backfilled",
+  "pick": "**#2 Hiện Trường Giả** — thám tử nối chỉ đỏ rồi chỉ nhầm người, khoảnh khắc đáng quay clip nhất",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "E",
+    "title": "Không Nguyên Âm",
+    "genre": "Ô chữ 1v1",
+    "source_game": "Words With Friends 2",
+    "hook": "Ô chữ 1v1 bỏ hẳn nguyên âm khỏi túi chữ: giá của bạn chỉ có phụ âm, nguyên âm chạm là có, nhưng chữ bạn điền nằm lại trên bàn cho đối thủ dùng.",
+    "caption": "**#1 · KHÔNG NGUYÊN ÂM** — Ô chữ 1v1\n**Nỗi đau:** Người chơi Words With Friends hay bốc phải giá toàn nguyên âm hoặc thiếu nguyên âm, có người than quá nhiều lượt như vậy, lối ra chỉ là mất lượt đổi chữ hoặc mua Swap+ bằng xu.\n**Là gì:** Ô chữ 1v1 bỏ hẳn nguyên âm khỏi túi chữ: giá của bạn chỉ có phụ âm, nguyên âm chạm là có, nhưng chữ bạn điền nằm lại trên bàn cho đối thủ dùng.\n**Cách chơi:** Kéo S, P, R, N, G lên bàn rồi chạm khe giữa R và N để điền chữ I là thành SPRING; mỗi nguyên âm tự điền trừ 1 điểm nên SPRING ăn đậm còn RAPID mất 2 điểm. Chữ A bạn điền cạnh ô nhân ba là cửa mở cho đối thủ, nên mỗi lượt là cân từ to với nguyên âm để lại.\n**USP:** Words With Friends 2, Scrabble GO bán Swap+ và gợi ý bằng xu, gem, bỏ giá thiếu nguyên âm là bỏ luôn lý do mua; Wordsy cũng chỉ dùng phụ âm nhưng là board game, nguyên âm không nằm lại cho ai; ở đây mỗi chữ bạn điền là quà cho đối thủ.\n_E: Words With Friends → bỏ nguyên âm khỏi túi chữ · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-06/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "R",
+    "title": "Hiện Trường Giả",
+    "genre": "Giải đố suy luận",
+    "source_game": "Criminal Case",
+    "hook": "Game trinh thám lật vai, không năng lượng: bạn là hung thủ có 60 giây dàn dựng hiện trường, và cùng một căn phòng, dựng khác đi là thám tử máy suy ra một kết cục khác.",
+    "caption": "**#2 · HIỆN TRƯỜNG GIẢ** — Giải đố suy luận\n**Nỗi đau:** Người chơi Criminal Case muốn đủ sao để đi tiếp phải tìm lại đúng danh sách đồ trong cùng một cảnh, mỗi lượt tốn năng lượng, lần thứ năm vẫn y lần đầu.\n**Là gì:** Game trinh thám lật vai, không năng lượng: bạn là hung thủ có 60 giây dàn dựng hiện trường, và cùng một căn phòng, dựng khác đi là thám tử máy suy ra một kết cục khác.\n**Cách chơi:** Kéo thả đồ vật: thêm một ly rượu, vặn đồng hồ lùi một tiếng, nhét con dao vào tay người làm vườn. Hết giờ, thám tử bước vào, nối chỉ đỏ lên bảng và chỉ tay vào một người, còn dấu vết bạn quên xoá là sợi chỉ đỏ quay về phía bạn.\n**USP:** Criminal Case, June's Journey bắt tìm lại một cảnh; Overboard! cho làm hung thủ nhưng bằng chọn lời thoại, Perfect Crime cho dàn dựng nhưng là game PC nhiều bước; ở đây mỗi vụ là 60 giây kéo thả một ngón, và cảnh thám tử chỉ nhầm người là clip đáng quay.\n_R: Criminal Case → thám tử thành hung thủ · Fable 8/8/9/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 9,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-06/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "P",
+    "title": "Ván Rơi Giữ Lỗ",
+    "genre": "Screw puzzle",
+    "source_game": "Wood Nuts & Bolts Puzzle",
+    "hook": "Screw puzzle mà món thêm lỗ người ta bán bằng vàng thì bạn tự tháo ra: tấm ván rơi xuống vẫn giữ nguyên lỗ của nó.",
+    "caption": "**#3 · VÁN RƠI GIỮ LỖ** — Screw puzzle\n**Nỗi đau:** Người chơi Wood Nuts & Bolts Puzzle kẹt vì hết lỗ trống để chuyển vít, muốn hoàn tác một nước phải xem quảng cáo, có người cộng lại cả năm phút, còn bên Screw Jam thì phải mua thêm lỗ, búa bằng vàng.\n**Là gì:** Screw puzzle mà món thêm lỗ người ta bán bằng vàng thì bạn tự tháo ra: tấm ván rơi xuống vẫn giữ nguyên lỗ của nó.\n**Cách chơi:** Chạm vít rồi chạm lỗ trống để chuyển như Wood Nuts & Bolts, tấm ván hết vít rơi xuống khay đáy. Hết lỗ trống thì kéo một tấm ván dưới khay lên ghim vào bàn: mỗi lỗ trên tấm đó là một chỗ cắm vít mới, nên tháo tấm ba lỗ trước là để dành ba đường lui.\n**USP:** Wood Nuts & Bolts và Screw Jam bán thêm lỗ, búa bằng vé, vàng và quảng cáo, cho không là mất nguồn thu; ở đây đường lui là những tấm ván bạn đã tháo, nên thứ tự tháo mới là kỹ năng.\n_P: Wood Nuts & Bolts → ván rơi thành lỗ cứu kẹt · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-06/idea3.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-05",
   "weekday_vi": "Thứ Bảy",
   "letters": [

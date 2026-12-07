@@ -9,6 +9,7 @@ window.claude = { use: function (name) { return Promise.resolve(name !== "db" ? 
       .catch(function () { if (fail) fail({ code: "unavailable", message: "fetch days.json" }); });
     return function () {}; } }; } }); } };
 </script>
+<script>window.DP_SITE = {"bot": "En3rgy88_bot", "hours": "9h–22h"};</script>
 <title>Daily Pitching</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -100,6 +101,10 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .day.gap { gap: 0; }
 .gap-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: var(--radius); color: var(--muted); font-size: 14px; }
 .gap-row b { font-family: var(--font-display); font-weight: 700; font-size: 18px; color: var(--ink); text-transform: uppercase; letter-spacing: .02em; }
+.req { margin-left: auto; align-self: center; display: inline-flex; align-items: center; min-height: 36px; padding: 6px 16px; border-radius: 999px; background: var(--ink); color: var(--bg); font-weight: 600; font-size: 13.5px; text-decoration: none; white-space: nowrap; }
+.req:hover { opacity: .88; }
+.req:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.req-note { flex-basis: 100%; font-size: 12.5px; }
 
 /* Ý tưởng */
 .ideas { display: grid; gap: 14px; }
@@ -259,6 +264,14 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
       "</div></div></article>";
   }
 
+  function siteBot() {
+    var s = window.DP_SITE;
+    return s && typeof s.bot === "string" && /^[A-Za-z0-9_]{5,32}$/.test(s.bot) ? s.bot : "";
+  }
+  function askedAt(date) {
+    try { return localStorage.getItem("dp-req-" + date) || ""; } catch (e) { return ""; }
+  }
+
   function render() {
     var root = $("days");
     var byDate = {};
@@ -302,8 +315,19 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
       var doc = byDate[date];
       if (!doc) {
         if (filtering) return;
-        var msg = date === today ? "Đang chuẩn bị. Tin thường tới khoảng 8h." : "Chưa có. Claude sẽ bù ngày này khi được mở.";
-        html += '<section class="day gap" id="d' + date.replace(/-/g, "") + '"><div class="gap-row"><b>' + esc(wd(date)) + "</b><span>" + dmy(date) + "</span><span>" + esc(msg) + "</span></div></section>";
+        var bot = siteBot(), msg, extra = "";
+        if (date === today) msg = "Đang chuẩn bị. Tin thường tới khoảng 8h.";
+        else if (bot) {
+          var asked = askedAt(date);
+          msg = "Chưa có ý tưởng ngày này.";
+          extra = '<a class="req" data-req="' + date + '" target="_blank" rel="noopener" href="https://t.me/' + bot + "?start=bu_" + date.replace(/-/g, "") + '">' +
+            (asked ? "Gửi lại lệnh bù" : "Tạo bù qua Telegram") + "</a>" +
+            '<span class="req-note">' + (asked
+              ? "Đã mở Telegram lúc " + esc(asked) + ". Nếu chưa gửi, bấm Bắt đầu (Start) trong chat với bot. "
+              : "Nút mở chat với bot Daily Pitching; chỉ chủ trang ra lệnh được. ") +
+            "Claude kiểm lệnh mỗi giờ " + esc(window.DP_SITE.hours || "") + ", báo trên Telegram khi bắt đầu và khi xong (mỗi ngày bù mất khoảng 1 giờ).</span>";
+        } else msg = "Chưa có. Claude sẽ bù ngày này khi được mở.";
+        html += '<section class="day gap" id="d' + date.replace(/-/g, "") + '"><div class="gap-row"><b>' + esc(wd(date)) + "</b><span>" + dmy(date) + "</span><span>" + esc(msg) + "</span>" + extra + "</div></section>";
         return;
       }
       var ideas = (doc.ideas || []).slice().sort(function (a, b) { return (a.n || 0) - (b.n || 0); }).filter(matches);
@@ -337,6 +361,15 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
     clearTimeout(qTimer);
     var v = e.target.value;
     qTimer = setTimeout(function () { state.q = v.trim().toLowerCase(); render(); }, 150);
+  });
+
+  // Nút "Tạo bù" (chỉ trang Vercel có window.DP_SITE.bot): mở chat bot với lệnh bu_YYYYMMDD
+  $("days").addEventListener("click", function (e) {
+    var a = e.target.closest("[data-req]");
+    if (!a) return;
+    var n = new Date(), p = function (x) { return (x < 10 ? "0" : "") + x; };
+    try { localStorage.setItem("dp-req-" + a.getAttribute("data-req"), p(n.getHours()) + ":" + p(n.getMinutes()) + " " + p(n.getDate()) + "/" + p(n.getMonth() + 1)); } catch (err) {}
+    setTimeout(render, 300);
   });
 
   // Ảnh lớn
