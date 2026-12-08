@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-08",
+  "weekday_vi": "Thứ Ba",
+  "letters": [
+   "R",
+   "A",
+   "C"
+  ],
+  "status": "sent",
+  "pick": "**#1 Đề Của Tôi** — luật rõ, chưa có trên store, dựng thử trong một tuần",
+  "notes": [
+   "Chữ A: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "R",
+    "title": "ĐỀ CỦA TÔI",
+    "genre": "Sudoku lật vai",
+    "source_game": "Sudoku.com / Good Sudoku",
+    "hook": "Sudoku khó nhất không phải đề để giải mà là bảng đã giải sẵn: mỗi số bạn xoá là một lần phải tự chứng minh ô đó vẫn suy ra được từ các ô còn lại, khó hơn mọi đề Expert.",
+    "caption": "**#1 · ĐỀ CỦA TÔI** — Sudoku lật vai\n**Nỗi đau:** Người chơi Sudoku lâu năm mở mức Expert trong app thì thấy đề vẫn quá dễ, app không còn mức nào đủ làm họ phải nghĩ.\n**Là gì:** Sudoku khó nhất không phải đề để giải mà là bảng đã giải sẵn: mỗi số bạn xoá phải tự chứng minh ô đó vẫn suy ra được, khó hơn mọi đề Expert.\n**Cách chơi:** Chạm một ô để xoá số, ô sáng xanh là bảng vẫn chỉ có đúng một lời giải, bấm giữ trước khi xoá để đánh dấu \"chắc chắn\" thì ô đó tính 2 điểm. Xoá nhầm con số đang \"gánh\" cả bảng thì lời giải thứ hai hiện chồng lên nhấp nháy và bạn mất 1 trong 3 mạng, xoá càng nhiều (giới hạn toán học là còn 17 số) thì điểm càng cao.\n**USP:** Sudoku.com và Good Sudoku sống bằng kho đề máy sinh vô hạn và quảng cáo giữa các đề; ở đây cả ngày chỉ có một bảng gốc và điểm là số ô bạn xoá được, so thẳng với cả thế giới.\n_R: Sudoku.com → người giải thành người ra đề · Fable 8/8/8/9_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 9
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-08/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "C",
+    "title": "RÓT KHÉO",
+    "genre": "Water sort có chất lỏng nặng nhẹ",
+    "source_game": "Water Sort Puzzle + rót cocktail nhiều tầng",
+    "hook": "Water sort ghép với trò rót cocktail nhiều tầng: mỗi màu có độ nặng in trên nhãn, nên tầng bị chôn vẫn nhận thêm được màu của nó mà không phải dỡ lớp trên.",
+    "caption": "**#2 · RÓT KHÉO** — Water sort có chất lỏng nặng nhẹ\n**Nỗi đau:** Người chơi Water Sort kẹt ở vài nước cuối thì chỉ còn hai lối: xem quảng cáo lấy thêm ống, hoặc hoàn tác, mà hết 5 lần hoàn tác lại phải xem quảng cáo.\n**Là gì:** Water sort ghép với trò rót cocktail nhiều tầng: mỗi màu có độ nặng in trên nhãn, nên tầng bị chôn vẫn nhận thêm được màu của nó mà không phải dỡ lớp trên.\n**Cách chơi:** Giữ một ống rồi kéo ngón tay sang ngang, kéo càng xa nước chảy càng mạnh, thả tay là dừng. Ống bên kia có đỏ ở đáy, vàng nhẹ phủ trên: rót đỏ thật chậm thì nó lặn qua lớp vàng xuống nhập với đỏ, rót vội thì hai màu hoà thành nước đục chiếm chỗ.\n**USP:** Water Sort Puzzle và Water Sort - Perfect Pouring đổ màu lên trên cùng theo cú chạm và sống bằng quảng cáo lấy ống; ở đây kẹt thì gỡ bằng tay khéo, họ muốn thêm phải làm lại hàng nghìn màn và mất nguồn tiền đó.\n_C: Water Sort + rót cocktail nhiều tầng → màu nặng tự chìm · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-08/idea3.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-07",
   "weekday_vi": "Thứ Hai",
   "letters": [
