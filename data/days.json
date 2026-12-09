@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-09",
+  "weekday_vi": "Thứ Tư",
+  "letters": [
+   "R",
+   "S",
+   "C"
+  ],
+  "status": "sent",
+  "pick": "**#1 Tay Năm Lá** — nỗi đau +5 lá có thật, đổi đúng một thứ",
+  "notes": [
+   "Chữ R: chưa có ý qua Fable hôm nay",
+   "Chữ C: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "S",
+    "title": "TAY NĂM LÁ",
+    "genre": "Solitaire TriPeaks",
+    "source_game": "Solitaire Grand Harvest",
+    "hook": "TriPeaks bỏ xấp rút úp: 5 lá cứu bàn nằm ngửa trên tay bạn, 2 lá bốc bù cũng ngửa sẵn.",
+    "caption": "**#1 · TAY NĂM LÁ** — Solitaire TriPeaks\n**Nỗi đau:** Người chơi Solitaire Grand Harvest kẹt khi bàn còn một lá mà xấp rút đã hết, phải trả hàng nghìn xu mua +5 lá mà lật ra vẫn có thể không có lá cần.\n**Là gì:** TriPeaks bỏ xấp rút úp: 5 lá cứu bàn nằm ngửa trên tay bạn, 2 lá bốc bù cũng ngửa sẵn.\n**Cách chơi:** Chạm lá hơn kém 1 so với lá đáy để nối chuỗi; hết đường thì thả một lá trên tay làm cầu, tay hết lá là thua, không bán thêm lá. Bạn giữ lá 7 suốt nửa màn, bàn lật ra lá 8 là thả xuống, chuỗi chạy một hơi 14 lá từ 8 lên K rồi vòng xuống.\n**USP:** Microsoft Solitaire Collection úp kín xấp rút nên kẹt là do bài, Grand Harvest còn bán +5 lá ngay chỗ kẹt đó và khó bỏ vì đó là chỗ thu tiền; ở đây giữ hay thả mỗi lá là quyết định của bạn.\n_S: Grand Harvest → xấp rút úp thành 5 lá ngửa · Fable 9/8/8/9_",
+    "scores": {
+     "pain": 9,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 9
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-09/idea2.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-08",
   "weekday_vi": "Thứ Ba",
   "letters": [
