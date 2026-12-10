@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-10",
+  "weekday_vi": "Thứ Năm",
+  "letters": [
+   "E",
+   "M",
+   "R"
+  ],
+  "status": "sent",
+  "pick": "**#1 Một Khúc Cua** — nỗi đau xe nạp tiền có thật, 8 giây là hiểu",
+  "notes": [
+   "Chữ E: chưa có ý qua Fable hôm nay",
+   "Chữ R: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "M",
+    "title": "MỘT KHÚC CUA",
+    "genre": "Đua xe 1v1",
+    "source_game": "Asphalt Legends Unite",
+    "hook": "Cuộc đua thu còn một khúc cua 8 giây, hai người cùng một chiếc xe, ai dám phanh muộn hơn thì thắng.",
+    "caption": "**#1 · MỘT KHÚC CUA** — Đua xe 1v1\n**Nỗi đau:** Người chơi Asphalt Legends Unite đua mạng gặp xe nâng cấp bằng tiền, vào cua khéo hơn vẫn bị vượt ngay đoạn thẳng sau đó.\n**Là gì:** Cuộc đua thu còn một khúc cua 8 giây, hai người cùng một chiếc xe, ai dám phanh muộn hơn thì thắng.\n**Cách chơi:** Xe tự chạy hết ga: chạm giữ là phanh, vẫn giữ mà trượt ngón trái phải là ôm cua, nhả tay là xe vọt ra; vệt khói cho thấy phanh sớm hay muộn. Trận 3 cua đấu bóng mờ đối thủ; ở cua thứ 3 người đang thua được xem trước vệt phanh của người dẫn: phanh muộn hơn họ một mét mà không văng là lật cả trận.\n**USP:** CSR2 chỉ còn đoạn thẳng nên ai nâng máy nhiều thắng, Asphalt Legends Unite bán xe mạnh hơn, Hot Lap League công bằng nhưng chạy trọn vòng mới biết thua ở đâu; ở đây 8 giây là có kết quả, chiếu chậm chỉ đúng mét bạn phanh sớm.\n_M: Asphalt → cả cuộc đua thu còn một khúc cua · Fable 8/8/8/9_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 9
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-10/idea2.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-09",
   "weekday_vi": "Thứ Tư",
   "letters": [
