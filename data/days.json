@@ -1,5 +1,73 @@
 [
  {
+  "date": "2026-12-12",
+  "weekday_vi": "Thứ Bảy",
+  "letters": [
+   "A",
+   "S",
+   "R"
+  ],
+  "status": "sent",
+  "pick": "**#1 DẤU TAY** — nỗi đau gợi ý bán xu có thật, chưa ai dùng dấu chạm người chơi làm gợi ý",
+  "notes": [
+   "Chữ A: chưa có ý qua Fable hôm nay",
+   "Chữ R: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "S",
+    "title": "DẤU TAY",
+    "genre": "Giải đố thoát phòng",
+    "source_game": "Rooms & Exits (Webelinx Games)",
+    "hook": "Kẹt ở đâu, rắc bột ở đó: game thoát phòng thay nút gợi ý bán bằng xu bằng lọ bột hiện dấu tay của những người đã giải đúng bước bạn đang kẹt.",
+    "caption": "**#1 · DẤU TAY** — Giải đố thoát phòng\n**Nỗi đau:** Người chơi Rooms & Exits kẹt ở một ổ khoá thì gợi ý cuối tốn 300 xu trong khi mỗi quảng cáo chỉ cho 20 xu, nên xem cả chục quảng cáo rồi gợi ý lại chỉ vào câu đố đã giải xong.\n**Là gì:** Kẹt ở đâu, rắc bột ở đó: game thoát phòng thay nút gợi ý bán xu bằng lọ bột hiện dấu tay của người đã giải đúng bước bạn đang kẹt.\n**Cách chơi:** Vuốt rắc bột thì chỉ hiện dấu tay của bước kế tiếp, chỗ đã xong thì sạch trơn. Rắc lên tường trống, hàng trăm vệt tay dồn về đúng một viên gạch lỏng; cạy ra là mẩu giấy ghi phép tính, mã két vẫn phải tự suy.\n**USP:** Rooms & Exits và Adventure Escape Mysteries sống bằng bán gợi ý nên không thể cho không; ở đây gợi ý là dấu chạm của người giải thật, chỉ chỗ chứ không cho đáp án, càng đông người giải càng rõ, không ai phải xem quảng cáo để qua màn.\n_S: Rooms & Exits → gợi ý bán xu thành bột dấu tay · Fable 9/8/8/7_",
+    "scores": {
+     "pain": 9,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-12/idea2.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "weekday_vi": "Thứ Sáu",
+  "letters": [
+   "E",
+   "C",
+   "M"
+  ],
+  "status": "backfilled",
+  "pick": "**#1 TÚI THÚ** — kho đầy thành cuộc chơi, nguồn 2026 kiểm được, prototype 2 tuần",
+  "notes": [
+   "Chữ E: chưa có ý qua Fable hôm nay",
+   "Chữ M: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "C",
+    "title": "TÚI THÚ",
+    "genre": "Bắt thú + xếp túi",
+    "source_game": "Pokémon GO + xếp túi lưới (Backpack Brawl)",
+    "hook": "Game bắt thú không có bóng để ném: mỗi con là một khối hình, nhét vừa vào túi 6×6 thì nó là của bạn, con nào từng nằm trong túi đều ghi mãi vào sổ sưu tầm, thả đi không mất dấu.",
+    "caption": "**#1 · TÚI THÚ** — Bắt thú + xếp túi\n**Nỗi đau:** Người chơi Pokémon GO trước mỗi event lớn phải ngồi dọn kho, thả bớt con trùng, canh sáng hôm đó mới mua thêm chỗ cho 8 tiếng đi bắt.\n**Là gì:** Game bắt thú không có bóng để ném: mỗi con là một khối hình, nhét vừa vào túi 6×6 thì nó là của bạn, con nào từng nằm trong túi đều ghi mãi vào sổ sưu tầm.\n**Cách chơi:** Mỗi ngày 10 con thú hiện ra, mỗi con bạn có 30 giây kéo khối hình của nó vào túi, xoay như xếp hành lý, không vừa thì nó bay mất. Con rồng chữ L hiếm hiện ra lúc túi gần kín, bạn xoay lại cả túi, thả một con nhỏ, và nó trượt vừa khít ô cuối cùng.\n**USP:** Pokémon GO bán ô kho bằng tiền nên không thể biến kho chật thành cuộc chơi, còn NEODUEL: Backpack Monsters xếp thú vào ba lô để chúng tự đánh nhau và chỉ có trên PC; ở đây không có trận đánh, xếp túi chính là cách bắt.\n_C: Pokémon GO + xếp túi lưới · Fable 8/8/8/9_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 9
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-11/idea2.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "weekday_vi": "Thứ Năm",
   "letters": [
