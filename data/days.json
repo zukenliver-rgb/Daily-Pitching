@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-13",
+  "weekday_vi": "Chủ Nhật",
+  "letters": [
+   "A",
+   "R",
+   "C"
+  ],
+  "status": "sent",
+  "pick": "",
+  "notes": [
+   "Hôm nay không có ý nào qua Fable sau 3 vòng chấm",
+   "Chữ A: chưa có ý qua Fable hôm nay",
+   "Chữ R: chưa có ý qua Fable hôm nay",
+   "Chữ C: chưa có ý qua Fable hôm nay (gần nhất: KHO TRÀN 9/8/7/8, thiếu Wow)"
+  ],
+  "ideas": []
+ },
+ {
   "date": "2026-12-12",
   "weekday_vi": "Thứ Bảy",
   "letters": [
