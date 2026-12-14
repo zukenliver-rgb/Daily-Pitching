@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-14",
+  "weekday_vi": "Thứ Hai",
+  "letters": [
+   "E",
+   "C",
+   "A"
+  ],
+  "status": "sent",
+  "pick": "**#3 NÉT CHỮ** — cơ chế chưa ai làm, nhìn một nét là hiểu cách chơi",
+  "notes": [
+   "Chữ E: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "C",
+    "title": "PHI TIÊU BINGO",
+    "genre": "Bingo + phi tiêu",
+    "source_game": "Bingo Blitz + phi tiêu",
+    "hook": "Bingo không máy gọi số, không credit: số được gọi là chỗ mũi phi tiêu của bạn cắm xuống.",
+    "caption": "**#2 · PHI TIÊU BINGO** — Bingo + phi tiêu\n**Nỗi đau:** Người chơi Bingo Blitz tiêu hết credit sau vài ván thua mà chẳng làm gì sai, chỉ ngồi chạm theo số máy gọi, rồi phải nạp tiền mua power-up mới mong theo kịp người khác.\n**Là gì:** Bingo không máy gọi số, không credit: vào phòng miễn phí, và số được gọi là chỗ mũi phi tiêu của bạn cắm xuống.\n**Cách chơi:** Mỗi 3 giây cả 4 người cùng vuốt ném vào bảng 25 ô số to, mũi của ai trúng ô nào thì số đó được gọi cho cả phòng đánh dấu. Ô nào đối thủ đang thiếu thì viền màu avatar của họ, nên bạn né những ô đó để ngắm số chỉ mình cần, và một mũi trượt sang ô bên cạnh có thể gọi đúng số cho đối thủ BINGO.\n**USP:** Blackout Bingo cho thi chạm nhanh, Bingo Dice cho tung xúc xắc, nhưng số vẫn do máy hay xúc xắc ra; ở đây số là điểm rơi mũi tiêu của bạn và một mũi phục vụ cả 4 tấm vé, còn Bingo Blitz vẫn bán power-up may rủi.\n_C: Bingo Blitz + phi tiêu → tự tay gọi số · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-14/idea2.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "A",
+    "title": "NÉT CHỮ",
+    "genre": "Game chữ đánh quái bằng gõ vuốt",
+    "source_game": "Wordscapes / ZType + gõ vuốt bàn phím",
+    "hook": "Cả bàn phím QWERTY là chiến trường và một nét vuốt gõ chữ là một nhát chém.",
+    "caption": "**#3 · NÉT CHỮ** — Game chữ đánh quái bằng gõ vuốt\n**Nỗi đau:** Người chơi Wordscapes cày tới level 8.000 thì gặp lại y những màn cũ, còn game gõ chữ bắn quái như ZType thì bàn phím ảo chật, mổ từng phím là trượt.\n**Là gì:** Mượn cách gõ vuốt trên bàn phím điện thoại: cả bàn phím QWERTY là chiến trường và một nét vuốt là một nhát chém.\n**Cách chơi:** Quái bò lên các phím, bạn vuốt một nét gõ một từ tiếng Anh có thật, từ được nhận ra thì mỗi chữ cái của từ chém con quái đứng trên phím đó, phím chỉ lướt qua không tính. Quái đầu sỏ đứng trên Q, Z, X nên phải nghĩ ra từ chứa đúng mấy chữ hiếm ấy, và một nét \"QUARTZ\" hạ sáu con cùng lúc.\n**USP:** Wordscapes phải thiết kế tay từng màn 6 chữ nên mới lặp, còn ở đây màn chơi là vị trí quái trên 26 phím và cả từ điển là đáp án; ZType bắt mổ từng phím, ở đây một nét vuốt là đủ.\n_A: gõ vuốt bàn phím → nét vuốt thành nhát chém · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-14/idea3.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-13",
   "weekday_vi": "Chủ Nhật",
   "letters": [
