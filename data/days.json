@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-15",
+  "weekday_vi": "Thứ Ba",
+  "letters": [
+   "C",
+   "R",
+   "P"
+  ],
+  "status": "sent",
+  "pick": "**#2 RỜI LÀ CHỐT** — chưa MOBA nào biến rời trận thành nước đi, clip nghe điện thoại vẫn gánh team",
+  "notes": [
+   "Chữ P: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "C",
+    "title": "THÀNH XẾP TAY",
+    "genre": "Xây thành 4X một chạm",
+    "source_game": "Last War / Whiteout Survival + Tower Bloxx",
+    "hook": "4X mà tường thành cứng hay giòn do chính tay bạn thả: mỗi tầng lâu đài là một cú cần cẩu thả khối, đủ vật liệu đi đột kích về là xếp lên cấp ngay.",
+    "caption": "**#1 · THÀNH XẾP TAY** — Xây thành 4X một chạm\n**Nỗi đau:** Người chơi Last War lên nhà chính cấp 20 thì một lần nâng chờ 3–5 ngày, ngày ngày mở app chỉ bấm nhận rồi đóng, muốn nhanh phải mua tăng tốc.\n**Là gì:** 4X mà tường thành cứng hay giòn do chính tay bạn thả: mỗi tầng lâu đài là một cú cần cẩu thả khối, đủ vật liệu đi đột kích về là xếp lên cấp ngay.\n**Cách chơi:** Cần cẩu đưa khối tầng lắc qua lại, chạm để thả: thẳng thì khớp viền vàng, lệch thì phần thừa thò ra. Khi bị đột kích, đạn đá bắn vào chính tháp đó: chỗ thò ra gãy trước, tầng viền vàng hất đạn bật lại.\n**USP:** Last War và Whiteout Survival sống bằng bán tăng tốc nên không bỏ được đồng hồ, Top War bỏ đồng hồ bằng ghép hai nhà nhưng ghép kiểu gì cũng ra nhà y hệt; ở đây cú thả lệch hôm qua là đúng chỗ tường gãy khi bị đột kích hôm nay.\n_C: Last War + Tower Bloxx → cú thả lệch thành chỗ tường gãy · Fable 8/8/8/7_\n",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-15/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "R",
+    "title": "RỜI LÀ CHỐT",
+    "genre": "MOBA 3v3 8 phút",
+    "source_game": "Mobile Legends: Bang Bang",
+    "hook": "MOBA lật luật bỏ trận: rời đi không phải tội mà là một nước đi, tướng của bạn hóa tượng đá canh đúng chỗ đó.",
+    "caption": "**#2 · RỜI LÀ CHỐT** — MOBA 3v3 8 phút\n**Nỗi đau:** Người chơi Mobile Legends đang giữa trận 15 phút có cuộc gọi tới, bắt máy là bị tính AFK và trừ 5 điểm uy tín nếu không kịp vào lại; vài lần như vậy điểm tụt dưới 90 là bị khoá rank.\n**Là gì:** MOBA lật luật bỏ trận: rời đi không phải tội mà là một nước đi, tướng của bạn hóa tượng đá canh đúng chỗ đó.\n**Cách chơi:** Chạm đúp xuống đất hoặc thoát app, tướng cắm rễ thành tượng đá tự bắn như trụ, cứng thêm mỗi 10 giây bạn vắng. Quay lại, tượng vỡ thành chiêu cuối nạp theo thời gian bạn đi, tối đa 120 giây, và tượng không đẩy được đường nên cả đội cắm chốt là thua.\n**USP:** Mobile Legends phạt người rời, Honor of Kings cho AI chơi thay ở mức trung bình; ở đây vắng mặt là chiến thuật, cả đội tính ai cắm chốt ở đâu, khó copy vì hệ rank và điểm uy tín của họ dựng trên đủ 5 người.\n_R: Mobile Legends → bỏ trận thành cắm chốt · Fable 8/8/9/7_\n",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 9,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-15/idea2.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "weekday_vi": "Thứ Hai",
   "letters": [
