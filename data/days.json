@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-16",
+  "weekday_vi": "Thứ Tư",
+  "letters": [
+   "M",
+   "E",
+   "R"
+  ],
+  "status": "sent",
+  "pick": "**#1 GOM NỔ** — giữ hàng kín làm bom, xoá đúng cảm giác bị máy chia khối giết",
+  "notes": [
+   "Chữ E: chưa có ý qua Fable hôm nay",
+   "Chữ R: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "M",
+    "title": "GOM NỔ",
+    "genre": "Block puzzle giữ bom",
+    "source_game": "Block Blast!",
+    "hook": "Block puzzle mà hàng kín không tự nổ: mỗi hàng sáng là một quả bom bạn giữ lại, nên bị chia khối xấu thì bạn còn bom để mở đường, chỉ chết khi đã tiêu hết.",
+    "caption": "**#1 · GOM NỔ** — Block puzzle giữ bom\n**Nỗi đau:** Người chơi Block Blast xếp 15 phút sắp phá kỷ lục thì máy chia 3 khối không vừa chỗ nào, ván chết ngay và bị mời xem quảng cáo để hồi sinh.\n**Là gì:** Block puzzle mà hàng kín không tự nổ: mỗi hàng sáng là một quả bom bạn giữ lại, nên bị chia khối xấu thì bạn còn bom để mở đường, chỉ chết khi đã tiêu hết.\n**Cách chơi:** Kéo khối vào lưới 8×8; hàng hay cột nào kín thì phát sáng và đứng yên, chạm Nổ lúc nào cũng được để dọn hết hàng sáng. Nổ đúng nước vừa làm kín thêm hàng thì điểm nhân bình phương số hàng, cả bàn nổ một lần, còn nổ cứu lúc kẹt chỉ được điểm thường.\n**USP:** Block Blast, Woodoku, Blockudoku xoá hàng ngay khi kín và Block Blast bán hồi sinh đúng lúc bàn kẹt; ở đây bạn tự giữ mạng dự trữ, thứ họ khó copy vì sẽ tự cắt lượt xem quảng cáo hồi sinh.\n_M: Block Blast → phóng to combo thành bom tự giữ · Fable 9/8/8/9_",
+    "scores": {
+     "pain": 9,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 9
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-16/idea1.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-15",
   "weekday_vi": "Thứ Ba",
   "letters": [
