@@ -1,5 +1,105 @@
 [
  {
+  "date": "2026-12-18",
+  "weekday_vi": "Thứ Sáu",
+  "letters": [
+   "E",
+   "R",
+   "A"
+  ],
+  "status": "sent",
+  "pick": "**#3 BẮN TỪ CHỖ RƠI** — ná dời theo viên đạn, cú từ nóc tháp bắn xuống đáng quay clip",
+  "notes": [
+   "Chữ R: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "E",
+    "title": "MỘT NÉT TÌM",
+    "genre": "Tìm đồ một nét",
+    "source_game": "June's Journey",
+    "hook": "Game tìm đồ không cuộn, không phóng to, không có cú chạm nào để lỡ: cả cảnh nằm gọn một màn hình dọc, bạn vuốt một nét, món cần tìm nào nằm trên nét đều được nhặt.",
+    "caption": "**#1 · MỘT NÉT TÌM** — Tìm đồ một nét\n**Nỗi đau:** Người chơi June's Journey phải phóng to, cuộn cảnh để soi món tí hon; ngón tay lỡ chạm màn hình lúc đang cuộn là tính một lần chạm trượt, mất ván hoàn hảo dù không hề đoán sai.\n**Là gì:** Game tìm đồ không cuộn, không phóng to, không có cú chạm nào để lỡ: cả cảnh nằm gọn một màn hình dọc, bạn vuốt một nét, món cần tìm nào nằm trên nét đều được nhặt.\n**Cách chơi:** Mỗi cảnh có 6 món và 3 nét; nét rộng bằng ngón tay, nét chạm món mồi viền đỏ thì dừng ở đó, món đã đi qua vẫn được nhặt. Một nét cong luồn được qua cả 6 món thì cảnh bật sáng và 2 nét dư đổi thành sao.\n**USP:** June's Journey, Hidden City có nới vùng chạm thì vẫn là chạm 6 lần cho 6 món; ở đây điểm tính theo số nét, cảnh phải vẽ để các món nằm trên một đường luồn, nên hàng nghìn cảnh của họ không chấm theo nét được.\n_E: June's Journey → bỏ cú chạm, vuốt một nét · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-18/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "A",
+    "title": "BẮN TỪ CHỖ RƠI",
+    "genre": "Ná phá thành kiểu golf",
+    "source_game": "Angry Birds 2",
+    "hook": "Game ná phá thành chỉ một viên đạn dùng suốt màn, không rút thẻ, không bán thêm đạn, và mượn luật golf: đạn dừng ở đâu, ná dời tới đó.",
+    "caption": "**#3 · BẮN TỪ CHỖ RƠI** — Ná phá thành kiểu golf\n**Nỗi đau:** Người chơi Angry Birds 2 rút thẻ chim ngẫu nhiên nên dễ hết chim trước tháp cuối, lúc đó xem quảng cáo chỉ được một con, còn muốn ba con thì trả kim cương.\n**Là gì:** Game ná phá thành chỉ một viên đạn dùng suốt màn, không rút thẻ, không bán thêm đạn, và mượn luật golf: đạn dừng ở đâu, ná dời tới đó.\n**Cách chơi:** Kéo ná bắn quả cầu sắt; nó lăn qua mái tháp, dừng lại, và ná dời tới chỗ đó để bắn tiếp từ góc mới. Mỗi màn có số cú chuẩn, quá chuẩn 2 cú thì chơi lại ngay; cú khéo đáp lên nóc tháp thì cú sau bắn thẳng xuống lâu đài từ trên cao.\n**USP:** Angry Birds 2 và Angry Birds Friends đặt ná cố định nên phải chia nhiều loại chim rồi bán thêm chim; ở đây ná đi theo viên đạn, mỗi cú mở một góc bắn mới, thứ họ không thêm được nếu không dựng lại mọi màn.\n_A: Angry Birds 2 → bắn tiếp từ chỗ đạn dừng như golf · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-18/idea3.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "weekday_vi": "Thứ Năm",
+  "letters": [
+   "A",
+   "P",
+   "S"
+  ],
+  "status": "backfilled",
+  "pick": "**#3 KẸO QUAY VỀ** — kẹo vừa ăn quay lại băng chuyền, thua là do tính sai",
+  "notes": [
+   "Chữ P: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "A",
+    "title": "HỌC ĐÒN",
+    "genre": "Đối kháng 1v1",
+    "source_game": "Shadow Fight 4: Arena",
+    "hook": "Game đối kháng không có cấp tướng: mỗi trận ai cũng mang 3 chiêu cùng sát thương, chiêu mới chỉ học được từ người vừa đánh mình.",
+    "caption": "**#1 · HỌC ĐÒN** — Đối kháng 1v1\n**Nỗi đau:** Người chơi Shadow Fight 4: Arena lên tới cấp 4 là toàn gặp đối thủ cấp cao hơn, thua không phải vì đánh dở mà vì chưa nạp tiền nâng tướng.\n**Là gì:** Game đối kháng không có cấp tướng: mỗi trận ai cũng mang 3 chiêu cùng sát thương, chiêu mới chỉ học được từ người vừa đánh mình.\n**Cách chơi:** Chạm một trong 3 ô chiêu ở đáy màn hình để đánh, vuốt lên hoặc xuống để né; né trúng một chiêu lạ 3 lần là chiêu đó bay xuống thay ô chiêu bạn chọn ngay trong trận. Thua cũng không mất chiêu đã học, nên cú đá xoay vừa hạ bạn giờ là của bạn.\n**USP:** Shadow Fight 4: Arena và Mortal Kombat Mobile bán sức mạnh qua cấp tướng nên không bỏ được cấp; ở đây 3 chiêu ngang sức nên người có 40 chiêu không mạnh hơn người có 3, và lối học chiêu bằng né đòn của Absolver chưa có trên mobile.\n_A: Shadow Fight 4: Arena → học chiêu của người vừa đánh mình · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-17/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "S",
+    "title": "KẸO QUAY VỀ",
+    "genre": "Match-3 không may rủi",
+    "source_game": "Royal Match",
+    "hook": "Match-3 giữ nguyên mọi thứ, chỉ thay kẹo trời rơi bằng một băng chuyền trên nóc bàn: 9 viên sắp rơi luôn hiện sẵn, kẹo vừa ăn quay về cuối băng.",
+    "caption": "**#3 · KẸO QUAY VỀ** — Match-3 không may rủi\n**Nỗi đau:** Người chơi Royal Match qua màn 500 thấy màn nào cũng thiếu đúng 1–2 lượt, kẹo rơi như bị sắp sẵn để ép mua lượt.\n**Là gì:** Match-3 giữ nguyên mọi thứ, chỉ thay kẹo trời rơi bằng một băng chuyền trên nóc bàn: 9 viên sắp rơi luôn hiện sẵn, kẹo vừa ăn quay về cuối băng.\n**Cách chơi:** Vuốt đổi kẹo; ba viên đỏ vừa nổ bay lên xếp vào cuối băng chuyền, còn ô trống được lấp bằng đúng những viên đang đứng đầu băng, theo thứ tự trái sang phải. Thấy hai viên xanh đứng đầu băng, bạn ăn bộ ba sát bên phải một viên xanh ở hàng trên cùng để hai viên kia lấp vào thành bộ ba nổ tiếp.\n**USP:** Royal Match, Candy Crush chỉnh độ khó bằng kẹo rơi ngẫu nhiên và bán lượt đúng lúc bạn thiếu một nước nên khó để lộ thứ tự rơi; ở đây thua là do bạn tính sai.\n_S: Royal Match → kẹo trời rơi thành băng chuyền lộ sẵn · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-17/idea3.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "weekday_vi": "Thứ Tư",
   "letters": [
