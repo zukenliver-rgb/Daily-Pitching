@@ -1,5 +1,70 @@
 [
  {
+  "date": "2026-12-19",
+  "weekday_vi": "Thứ Bảy",
+  "letters": [
+   "P",
+   "C",
+   "S"
+  ],
+  "status": "sent",
+  "pick": "**#3 Kéo Hình** — nỗi đau chạm lệch mất mạng có bằng chứng mạnh nhất, hook thấy ngay",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "P",
+    "title": "MỘT NHÁT +10",
+    "genre": "Hành động nhịp, đánh boss",
+    "source_game": "Forge Master – Idle RPG",
+    "hook": "Game đánh boss mà rèn chính là ra đòn: kiếm mạnh tới đâu do nhịp tay bạn, không chờ lò.",
+    "caption": "**#1 · MỘT NHÁT +10** — Hành động nhịp, đánh boss\n**Nỗi đau:** Người chơi Forge Master – Idle RPG chỉ ngồi nhìn game tự rèn, tự đánh, muốn mạnh hơn thì chờ lò nâng cấp gần cả tuần.\n**Là gì:** Game đánh boss mà rèn chính là ra đòn: kiếm mạnh tới đâu do nhịp tay bạn, không chờ lò.\n**Cách chơi:** Chạm đúng lúc vòng sáng khép vào lưỡi kiếm trên đe thì kiếm +1 và sát thương nhân đôi; chạm lệch thì kiếm nứt, nứt 3 lần là vỡ. Vuốt lên là chém boss bằng cấp đang có, mà boss đập xuống sau mỗi 8 giây, trúng là mất 1 trong 3 tim và kiếm nứt thêm: chém +4 cho chắc, hay liều rèn tới +10 để một nhát chẻ đôi con rồng?\n**USP:** Blade Forge 3D bắt rèn xong mới ra trận, Forge Master tự rèn tự đánh; ở đây bạn rèn ngay dưới đồng hồ đập của boss và tự chọn lúc xả, điều Forge Master khó thêm vì cả game dựng trên Auto Forging và lò chờ nhiều ngày.\n_P: Forge Master → lò rèn thành đòn đánh · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-19/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "C",
+    "title": "DAO TRONG LỌ",
+    "genre": "Thả quả gộp vật lý",
+    "source_game": "Suika Game + Fruit Ninja",
+    "hook": "Suika ghép với con dao của Fruit Ninja: quả nào kẹt sai chỗ thì chém đôi nó, không ngồi cầu may.",
+    "caption": "**#2 · DAO TRONG LỌ** — Thả quả gộp vật lý\n**Nỗi đau:** Người chơi Suika Game xếp lọ cẩn thận rồi một quả nhỏ lọt khe giữa hai quả đào, chặn chúng gộp, và lọ dâng tới vạch mà bạn bó tay.\n**Là gì:** Suika ghép với con dao của Fruit Ninja: quả nào kẹt sai chỗ thì chém đôi nó, không ngồi cầu may.\n**Cách chơi:** Kéo và thả quả vào lọ, hai quả giống nhau chạm nhau là gộp thành quả to hơn. Vuốt một nét qua quả cam kẹt là chém nó thành một quả nho và một quả dâu văng về hai phía, nho rơi trúng nho là gộp luôn, hai quả đào lăn vào nhau, và mỗi ván chỉ có 3 lưỡi dao.\n**USP:** Merge Fruit – Watermelon Blast và các bản Suika có búa chỉ xoá một quả bằng nút bấm; ở đây dao tách quả thành hai mảnh và hướng vuốt quyết định mảnh nào rơi cạnh quả cùng cỡ để gộp tiếp, nên cứu lọ là nhờ tay.\n_C: Suika Game + Fruit Ninja → chém để gỡ kẹt · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-19/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "S",
+    "title": "KÉO HÌNH",
+    "genre": "Nonogram (giải đố logic)",
+    "source_game": "Nonogram.com",
+    "hook": "Nonogram mà mỗi con số đã là một thanh gỗ đúng độ dài nằm sẵn trên hàng: bạn chỉ trượt nó tới đúng chỗ, không tô ô nào.",
+    "caption": "**#3 · KÉO HÌNH** — Nonogram (giải đố logic)\n**Nỗi đau:** Người chơi Nonogram.com giải màn 20×20 trên điện thoại, ô nhỏ li ti, chạm lệch là mất mạng, hết ba mạng phải xem quảng cáo mới chơi tiếp.\n**Là gì:** Nonogram mà mỗi con số đã là một thanh gỗ đúng độ dài nằm sẵn trên hàng: bạn chỉ trượt nó tới đúng chỗ, không tô ô nào.\n**Cách chơi:** Đặt ngón cái lên hàng nào thì hàng đó phóng to, kéo trái phải là trượt thanh gần ngón nhất, thanh bắt dính theo ô, đẩy thanh bên cạnh. Ba cột liền nhau cùng khớp thì cả mảng lật thành màu của bức tranh, nên tranh hiện dần từng mảng lúc bạn giải.\n**USP:** Nonogram.com và Picture Cross bắt chạm từng ô nhỏ, Nonogram.com còn trừ mạng mỗi lần chạm lệch; ở đây không thể tô thừa hay thiếu ô nên màn 20×20 chơi trọn bằng một ngón cái, điều Nonogram.com khó theo vì phải bỏ hệ mạng và chấm lại kho màn.\n_S: Nonogram.com → tô ô thành kéo thanh · Fable 9/8/8/8_",
+    "scores": {
+     "pain": 9,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-19/idea3.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "weekday_vi": "Thứ Sáu",
   "letters": [
