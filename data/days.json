@@ -1,5 +1,70 @@
 [
  {
+  "date": "2026-12-20",
+  "weekday_vi": "Chủ Nhật",
+  "letters": [
+   "E",
+   "S",
+   "A"
+  ],
+  "status": "sent",
+  "pick": "**#1 Xe Tăng Hất Đất** — đạt 8 cả bốn mục, chưa game nào lấy đất làm vũ khí duy nhất",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "E",
+    "title": "XE TĂNG HẤT ĐẤT",
+    "genre": "Bắn tank lượt 1v1",
+    "source_game": "Tank Stars",
+    "hook": "Game xe tăng không có viên đạn nào để bán: hai xe y hệt, bạn giũ mặt đất như giũ chăn để hất xe địch xuống vực.",
+    "caption": "**#1 · XE TĂNG HẤT ĐẤT** — Bắn tank lượt 1v1\n**Nỗi đau:** Người chơi Tank Stars lái tank miễn phí vào trận gặp ngay đối thủ cầm tank và vũ khí phải trả tiền, biết mình thua trước cả phát đầu.\n**Là gì:** Game xe tăng không có viên đạn nào để bán: hai xe y hệt, bạn giũ mặt đất như giũ chăn để hất xe địch xuống vực.\n**Cách chơi:** Đến lượt, vuốt một nét trên mặt đất là đất cuộn thành sóng chạy sang địch; nét càng dài sóng càng cao nhưng đất dưới chân bạn trũng xuống bấy nhiêu. Sóng bò 3 giây mới tới, hất xe địch nảy, lật hoặc trượt khỏi mép vực; trong 3 giây đó địch kịp vuốt sóng ngược lại, hai sóng đâm nhau thành tường đất.\n**USP:** Tank Stars bán tank mạnh hơn, Pocket Tanks Deluxe và Worms W.M.D: Mobilize xoay quanh kho vũ khí; ở đây hai xe y hệt, không có gì để mua cho mạnh hơn, và cú lật xe rơi vực là clip 5 giây đáng quay.\n_E: Tank Stars → bỏ súng, đất là vũ khí · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-20/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "S",
+    "title": "PHÒNG CÓ NGƯỜI Ở",
+    "genre": "Xếp đồ dọn phòng",
+    "source_game": "Unpacking",
+    "hook": "Game dọn phòng không có đáp án chép sẵn: người chấm là cô thuê nhà dọn vào sống thử căn phòng bạn vừa xếp.",
+    "caption": "**#2 · PHÒNG CÓ NGƯỜI Ở** — Xếp đồ dọn phòng\n**Nỗi đau:** Người chơi Unpacking dỡ xong thùng cuối thì vài món bị viền đỏ dù nằm chỗ trông hợp lý, phải dời thử từng góc cho trúng ý nhà làm game; tắt luật đi thì đặt đâu cũng qua, chẳng có phản hồi gì.\n**Là gì:** Game dọn phòng không có đáp án chép sẵn: người chấm là cô thuê nhà dọn vào sống thử căn phòng bạn vừa xếp.\n**Cách chơi:** Kéo đồ từ thùng đặt đâu cũng được; bấm \"Dọn vào ở\" là cô sống một ngày tua nhanh 20 giây theo đúng chỗ bạn để đồ. Bàn chải để trong bếp thì cô đánh răng ở bồn rửa bát, đèn ngủ xa giường thì nửa đêm cô vấp ngã; mỗi lần đi vòng là một vạch đỏ, càng ít vạch càng nhiều sao.\n**USP:** Unpacking chấm theo danh sách chỗ hợp lệ định sẵn, My Tidy Life chỉ kéo-thả theo khuôn; ở đây cách xếp nào cũng được sống thử, và mỗi cú vấp của người thuê là một clip hài.\n_S: Unpacking → thay đáp án bằng người thuê · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-20/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "A",
+    "title": "BẾP BỐN TAY",
+    "genre": "Nấu ăn phối hợp một người",
+    "source_game": "Overcooked! 2",
+    "hook": "Nấu ăn phối hợp mà đồng đội là chính bạn của 45 giây trước, mượn \"bóng ma\" của game đua xe.",
+    "caption": "**#3 · BẾP BỐN TAY** — Nấu ăn phối hợp một người\n**Nỗi đau:** Người mê Overcooked chơi một mình phải bấm đổi qua lại giữa hai đầu bếp: đang bưng đĩa bên này thì đầu bếp kia đứng im cạnh nồi sắp cháy, bếp càng rối càng đổi không kịp.\n**Là gì:** Nấu ăn phối hợp mà đồng đội là chính bạn của 45 giây trước, mượn \"bóng ma\" của game đua xe.\n**Cách chơi:** Vòng 1 bạn chạm để điều đầu bếp xanh cắt cà chua; hết 45 giây, bếp tua lại từ đầu. Vòng 2 bạn điều đầu bếp đỏ, đầu bếp xanh tự diễn lại từng bước bạn vừa làm, nên bạn chụp được quả cà chua chính mình ném từ vòng trước; tới vòng 4 là bốn đầu bếp đều là bạn.\n**USP:** Overcooked chơi một mình vẫn bắt bạn đổi qua lại hai đầu bếp, Cooking Fever chỉ một đôi tay; ở đây mỗi vòng bạn chỉ lo một đầu bếp, và bếp nhận cả bóng ma của bạn bè: ba đầu bếp là họ, bạn chơi vòng còn thiếu.\n_A: Overcooked! 2 → mượn bóng ma game đua · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-20/idea3.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "weekday_vi": "Thứ Bảy",
   "letters": [
