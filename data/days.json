@@ -1,5 +1,88 @@
 [
  {
+  "date": "2026-12-22",
+  "weekday_vi": "Thứ Ba",
+  "letters": [
+   "C",
+   "S",
+   "P"
+  ],
+  "status": "sent",
+  "pick": "**#1 Thả Một Bi** — năng lượng thành bi pachinko, một điểm ra nhiều món nhờ tài xếp bàn",
+  "notes": [
+   "Chữ S, P: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "C",
+    "title": "THẢ MỘT BI",
+    "genre": "Merge kể chuyện",
+    "source_game": "Gossip Harbor + pachinko",
+    "hook": "Game merge mà mỗi điểm năng lượng là một viên bi thả từ đỉnh bàn, nảy qua các máy tạo đồ như bàn pachinko, nên cùng 100 năng lượng chơi được nửa tiếng thay vì 10 phút.",
+    "caption": "**#1 · THẢ MỘT BI** — Merge kể chuyện\n**Nỗi đau:** Người chơi Gossip Harbor hay Travel Town chạm máy tạo đồ là trừ năng lượng, thanh 100 điểm cạn sau chừng 10 phút rồi chờ 2 phút một điểm hoặc nạp tiền.\n**Là gì:** Game merge mà mỗi điểm năng lượng là một viên bi thả từ đỉnh bàn, nảy qua các máy tạo đồ như bàn pachinko, nên cùng 100 năng lượng chơi được nửa tiếng thay vì 10 phút.\n**Cách chơi:** Kéo ngang chọn chỗ thả rồi buông, bi đụng máy nào là máy đó nhả một món xuống ô trống bên cạnh. Muốn món nào thì kéo máy đó vào đường bi: xếp ba máy cà phê thành hàng chéo là một bi ra ba ly, hai ly rơi cạnh nhau tự gộp.\n**USP:** Gossip Harbor và Travel Town bán năng lượng vì mỗi chạm chỉ ra một món, còn ở đây một năng lượng ra mấy món là do tài xếp bàn của bạn; họ khó copy vì cả gói nạp dựng trên phép tính một chạm một món.\n_C: Gossip Harbor + pachinko → năng lượng thành bi dội · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-22/idea1.jpg"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "weekday_vi": "Thứ Hai",
+  "letters": [
+   "E",
+   "S",
+   "A"
+  ],
+  "status": "backfilled",
+  "pick": "**#3 Chà Cỏ** — gậy ai cũng như nhau, ngón tay dẫn bóng tới tận lỗ",
+  "notes": [
+   "Chữ S: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "E",
+    "title": "DẮT QUÁI",
+    "genre": "Survivor-like không vũ khí",
+    "source_game": "Survivor.io",
+    "hook": "Survivor-like mà bạn không cầm gì trong tay: 200 con quái đang đuổi sau lưng chính là băng đạn, và con trâu điên là cò súng.",
+    "caption": "**#1 · DẮT QUÁI** — Survivor-like không vũ khí\n**Nỗi đau:** Người chơi Survivor.io kẹt ở một chương vì vũ khí chưa đủ sát thương, máu chưa đủ trâu: màn phụ không cho đủ vàng để nâng, chỉ còn cày đồ hàng tuần hoặc nạp tiền.\n**Là gì:** Survivor-like mà bạn không cầm gì trong tay: 200 con quái đang đuổi sau lưng chính là băng đạn, và con trâu điên là cò súng.\n**Cách chơi:** Kéo một ngón để chạy, cả bầy đuổi theo thành một dòng dài sau lưng bạn. Mỗi đợt, một con Trâu Điên báo vạch đỏ 1 giây rồi lao thẳng vào bạn: chạy vòng ra sau bầy, né vào phút chót là nó húc xuyên cả dòng, dọn 150 con một lượt.\n**USP:** Survivor.io và Archero bán vũ khí, giáp, nâng chỉ số nên không thể bỏ vũ khí; Swarm Dodge bỏ vũ khí nhưng quái chỉ chết vì bẫy đặt sẵn; ở đây chính bầy quái là đạn, và cú dắt trâu xuyên 150 con là thứ người ta quay clip.\n_E: Survivor.io → bỏ vũ khí, quái tự giết nhau · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-21/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "A",
+    "title": "CHÀ CỎ",
+    "genre": "Mini golf 1v1",
+    "source_game": "Golf Battle",
+    "hook": "Mini golf mượn cái chổi của curling: bóng còn lăn là ngón tay bạn còn dẫn nó vào lỗ.",
+    "caption": "**#3 · CHÀ CỎ** — Mini golf 1v1\n**Nỗi đau:** Người chơi Golf Battle thua vì đối thủ cầm gậy đã nâng Power, Accuracy: đánh xong chỉ còn ngồi nhìn bóng dừng ngay mép lỗ, muốn chính xác hơn thì phải cày thẻ gậy hoặc nạp.\n**Là gì:** Mini golf mượn cái chổi của curling: bóng còn lăn là ngón tay bạn còn dẫn nó vào lỗ.\n**Cách chơi:** Kéo thả để đánh, rồi chà ngón tay lên mặt cỏ trước bóng: cỏ rạp trơn thành vệt sáng, chà lệch trái phải là bóng bẻ cong, mỗi cú chỉ 2 giây hơi. Vệt cỏ nằm lại trên sân, nên tới lượt đối thủ, đường trơn bạn mở có thể dẫn bóng họ vào lỗ hoặc trượt qua mép.\n**USP:** Golf Battle, Golf Clash bán gậy có chỉ số nên đánh xong chỉ còn ngồi nhìn; Flick Golf cho vuốt bẻ bóng lúc bay và vài nhịp nảy nhưng là bắn bia một mình, bóng lăn trên cỏ là hết; ở đây cả đoạn bóng lăn là của ngón tay, gậy ai cũng như nhau.\n_A: Golf Battle → mượn chổi curling, chà cỏ · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-21/idea3.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-20",
   "weekday_vi": "Chủ Nhật",
   "letters": [
