@@ -1,5 +1,70 @@
 [
  {
+  "date": "2026-12-23",
+  "weekday_vi": "Thứ Tư",
+  "letters": [
+   "E",
+   "C",
+   "P"
+  ],
+  "status": "sent",
+  "pick": "**#3 Cầu Dưa Hấu** — nông sản đầy kho thành gạch xây cầu mở đất",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "E",
+    "title": "THÒ ĐẦU",
+    "genre": "Đấu súng 1v1",
+    "source_game": "Call of Duty: Mobile",
+    "hook": "Đấu súng 1v1 bỏ hết cần chạy và nút bắn: ai cũng chỉ có một ngón và một câu hỏi, dám thò ra thêm nửa giây không?",
+    "caption": "**#1 · THÒ ĐẦU** — Đấu súng 1v1\n**Nỗi đau:** Chơi Call of Duty: Mobile bằng hai ngón cái, bạn vừa chạy vừa ngắm vừa bắn không kịp nên cứ thua người kẹp máy bốn ngón, dù bạn thấy họ trước.\n**Là gì:** Đấu súng 1v1 bỏ hết cần chạy và nút bắn: ai cũng chỉ có một ngón và một câu hỏi, dám thò ra thêm nửa giây không?\n**Cách chơi:** Giữ và kéo ngón tay ra khỏi tường, nhân vật nghiêng người theo, vòng ngắm tự bám đối thủ và nhỏ dần; buông tay là bắn một viên rồi thụp xuống. Nghiêng càng xa thì ngắm càng chuẩn mà thân càng lộ, trong lúc đối thủ cũng đang thò ra.\n**USP:** Snipers Duel và Shoot & Hide chia lượt người bắn người nấp, còn ở đây hai người thò ra cùng lúc và trả độ chuẩn bằng chính phần thân để lộ; họ muốn theo thì phải bỏ lượt, tức viết lại cả trận đấu.\n_E: Call of Duty: Mobile → bỏ cần chạy, nút bắn · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-23/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "C",
+    "title": "HÀNG DÂY CUNG",
+    "genre": "Bóng đá 1v1",
+    "source_game": "eFootball / FC Mobile + bi lắc",
+    "hook": "Bóng đá ghép với bi lắc: mỗi hàng cầu thủ là một sợi dây thun, chạm hàng nào là cầm cả hàng đó, máy không bao giờ chọn người hộ bạn.",
+    "caption": "**#2 · HÀNG DÂY CUNG** — Bóng đá 1v1\n**Nỗi đau:** Đang phòng thủ trong eFootball hay FC Mobile, bạn bấm đổi cầu thủ mà máy đưa nhầm người ở xa, còn hậu vệ cạnh bóng đứng nhìn bàn thua.\n**Là gì:** Bóng đá ghép với bi lắc: mỗi hàng cầu thủ là một sợi dây thun, chạm hàng nào là cầm cả hàng đó, máy không bao giờ chọn người hộ bạn.\n**Cách chơi:** Kéo ngang để cả hàng trượt theo bóng, kéo lùi đúng lúc bóng tới thì hàng võng xuống như găng tay và ôm gọn bóng. Bóng nằm trong túi dây, bạn kéo sang trái hay phải để ngắm rồi buông: cả hàng bật lên, bắn trả bóng với chính lực cú sút của đối thủ.\n**USP:** Bi lắc như Kickabout hay Table Football chỉ gạt được bóng vì hàng cầu thủ cứng, còn hàng dây thun bắt được bóng rồi bắn trả, nên cú sút càng mạnh càng dễ bị trả; thêm vào thì họ phải thay cả luật lẫn vật lý bàn bóng.\n_C: eFootball + bi lắc → hàng cầu thủ thành dây cung · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-23/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "P",
+    "title": "CẦU DƯA HẤU",
+    "genre": "Nông trại xây dựng",
+    "source_game": "Hay Day",
+    "hook": "Nông trại không có nhà kho: dưa hấu, bí ngô, bó rơm hái ra chính là gạch, nên hái dư bao nhiêu thì cây cầu dưa hấu của bạn dài thêm bấy nhiêu.",
+    "caption": "**#3 · CẦU DƯA HẤU** — Nông trại xây dựng\n**Nỗi đau:** Người chơi Hay Day đang mùa thu hoạch thì silo báo đầy, không hái được nữa, phải bán bớt nông sản hoặc chờ gom đủ ốc vít, ván gỗ để nới kho.\n**Là gì:** Nông trại không có nhà kho: dưa hấu, bí ngô, bó rơm hái ra chính là gạch, nên hái dư bao nhiêu thì cây cầu dưa hấu của bạn dài thêm bấy nhiêu.\n**Cách chơi:** Kéo từng quả vừa hái chồng lên nhau bên bờ suối, bí ngô làm trụ, rơm làm mặt cầu; cầu đứng vững là đàn heo đi qua, mở luôn mảnh đất bên kia. Khách tới mua 5 quả dưa thì bạn tự rút từ cây cầu: rút khéo là có tiền mà cầu vẫn đứng, rút nhầm trụ là cả cầu lăn xuống suối, nhặt lên xếp lại.\n**USP:** Hay Day và Township bắt cất nông sản vào kho rồi bán cách nới kho, còn ở đây hàng dư là vật liệu mở đất; họ khó copy vì bỏ kho là phải làm lại cả nền kinh tế.\n_P: Hay Day → nông sản tồn kho thành gạch xây · Fable 9/8/8/7_",
+    "scores": {
+     "pain": 9,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-23/idea3.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "weekday_vi": "Thứ Ba",
   "letters": [
