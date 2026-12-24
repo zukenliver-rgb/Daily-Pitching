@@ -1,5 +1,70 @@
 [
  {
+  "date": "2026-12-24",
+  "weekday_vi": "Thứ Năm",
+  "letters": [
+   "S",
+   "M",
+   "A"
+  ],
+  "status": "sent",
+  "pick": "**#3 Đang Nhập…** — giữ lại chữ nghi phạm vừa xoá để bắt hắn khai thật",
+  "notes": [],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "S",
+    "title": "MẶC LÀ ĐỐ",
+    "genre": "Phối đồ đố vui",
+    "source_game": "Covet Fashion",
+    "hook": "Game phối đồ không ai chấm đẹp xấu: bạn mặc cho người mẫu một đề bí mật, người lạ nhìn bộ đồ và đoán trúng đề thì bạn ăn điểm.",
+    "caption": "**#1 · MẶC LÀ ĐỐ** — Phối đồ đố vui\n**Nỗi đau:** Người chơi Covet Fashion phối cả buổi rồi đem đi bầu chọn thì gặp người cấp 100 đủ tóc, đủ phụ kiện nạp tiền, nên bộ đồ có ý tưởng vẫn thua bộ đồ đắt.\n**Là gì:** Game phối đồ không ai chấm đẹp xấu: bạn mặc cho người mẫu một đề bí mật, người lạ nhìn bộ đồ và đoán trúng đề thì bạn ăn điểm.\n**Cách chơi:** Nhận đề \"Cô dâu bỏ trốn\", bạn kéo tối đa 3 món từ giá đồ 12 món ai cũng như ai: váy cưới, giày chạy, vali. Người xem chọn 1 trong 4 đề na ná nhau (\"Cô dâu\", \"Đi du lịch\"…), và bạn dùng càng ít món mà họ vẫn đoán trúng thì điểm càng cao.\n**USP:** Covet Fashion và Dress to Impress (Roblox) cho người chơi chấm sao nên đồ hiếm và gu số đông thắng; ở đây món rẻ mà gợi đúng ý mới thắng, Covet khó theo vì họ sống bằng bán đồ để được điểm cao.\n_S: Covet Fashion → thay chấm sao bằng đoán đề · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-24/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "M",
+    "title": "MỘT LÁ",
+    "genre": "Roguelike đánh bài",
+    "source_game": "Slay the Spire",
+    "hook": "Roguelike đánh bài không có tay bài: cả bộ bài là 6 dòng chữ to trên đúng một lá kín màn hình, địch xé dòng nào là bạn mất đòn đó.",
+    "caption": "**#2 · MỘT LÁ** — Roguelike đánh bài\n**Nỗi đau:** Chơi Slay the Spire trên điện thoại, chữ trên bài bé tới mức phải chạm từng lá mới đọc được, mà chạm thì ngón tay che mất chữ và lỡ đánh nhầm lá.\n**Là gì:** Roguelike đánh bài không có tay bài: cả bộ bài là 6 dòng chữ to trên đúng một lá kín màn hình, địch xé dòng nào là bạn mất đòn đó.\n**Cách chơi:** Nắm mép phải để kéo dòng lên xuống, xếp \"Nhân đôi dòng dưới\" ngay trên \"Chém 4\", rồi vuốt một cái cho cả lá chạy từ trên xuống. Địch báo trước sẽ xé dòng thứ mấy nên bạn đẩy dòng yếu nhất vào đó chịu đòn, hạ được nó thì xé một dòng của nó dán vào lá mình.\n**USP:** Slay the Spire và Dawncaster bắt bạn cầm cả tay bài và chờ rút trúng lá cần; ở đây mọi đòn luôn nằm trước mắt bằng chữ to và bạn tự chọn mất đòn nào, họ muốn theo phải bỏ việc rút bài, tức làm lại cả game.\n_M: Slay the Spire → thu bộ bài còn một lá · Fable 8/8/8/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-24/idea2.jpg"
+   },
+   {
+    "n": 3,
+    "letter": "A",
+    "title": "ĐANG NHẬP…",
+    "genre": "Trinh thám qua chat",
+    "source_game": "Duskwood",
+    "hook": "Trinh thám qua chat không có bàn xếp đá nào: câu đố là chính dòng \"đang nhập…\", bạn thấy nghi phạm gõ từng chữ rồi xoá trước khi gửi, và chỗ bị xoá mới là lời thật.",
+    "caption": "**#3 · ĐANG NHẬP…** — Trinh thám qua chat\n**Nỗi đau:** Chơi truyện trinh thám qua chat như Duskwood, Moonvale, bạn đang hỏi chuyện nghi phạm thì phải dừng giải mấy bàn xếp đá mới được đọc tiếp vài tin nhắn.\n**Là gì:** Trinh thám qua chat không có bàn xếp đá nào: câu đố là chính dòng \"đang nhập…\", bạn thấy nghi phạm gõ từng chữ rồi xoá trước khi gửi, và chỗ bị xoá mới là lời thật.\n**Cách chơi:** Nghi phạm gõ \"Tối đó tôi ở nhà cô ấy\" rồi xoá lùi; bạn đè ngón tay giữ lại \"cô ấy\" trước khi con trỏ nuốt mất. Hắn gửi \"Tối đó tôi ở nhà\", bạn ném mảnh chữ vừa giữ vào tin đó, hắn im lặng, gõ, xoá, rồi khai khác đi.\n**USP:** Duskwood và Moonvale chặn truyện bằng bàn xếp đá, An Elmwood Trail bỏ chặn nhưng vẫn chỉ cho đọc tin đã gửi; ở đây câu đố nằm ngay lúc hắn gõ, muốn theo họ phải viết lại từng câu thoại thành hai lớp nói và giấu.\n_A: Duskwood → mượn \"đang nhập…\" của app chat · Fable 8/8/9/8_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 9,
+     "build_now": 8
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-24/idea3.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "weekday_vi": "Thứ Tư",
   "letters": [
