@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-26",
+  "weekday_vi": "Thứ Bảy",
+  "letters": [
+   "P",
+   "E",
+   "R"
+  ],
+  "status": "sent",
+  "pick": "**#1 Sợi Tiền Tuyến** — cả đạo quân là một sợi dây, bạn nặn bằng ngón tay",
+  "notes": [
+   "Chữ P: chưa có ý qua Fable hôm nay"
+  ],
+  "ideas": [
+   {
+    "n": 1,
+    "letter": "E",
+    "title": "SỢI TIỀN TUYẾN",
+    "genre": "Chiến thuật thời gian thực một ngón",
+    "source_game": "ROME: Total War",
+    "hook": "Game dàn trận không có nút chọn quân: cả đạo quân là một sợi dây vắt ngang màn hình và bạn nặn nó bằng ngón tay.",
+    "caption": "**#1 · SỢI TIỀN TUYẾN** — Chiến thuật thời gian thực một ngón\n**Nỗi đau:** Người mê dàn trận chơi ROME: Total War trên điện thoại, đúng lúc hai quân giáp nhau thì chạm trượt, bỏ chọn nhầm đội, không kéo nổi hàng quân ra cho thẳng.\n**Là gì:** Game dàn trận không có nút chọn quân: cả đạo quân là một sợi dây vắt ngang màn hình và bạn nặn nó bằng ngón tay.\n**Cách chơi:** Đặt ngón tay lên một khúc dây rồi đẩy lên: lính dồn về, khúc đó dày lên và lấn tới, còn hai bên mỏng đi trông thấy. Đẩy hai mũi vòng ra sau lưng địch cho chạm nhau là 40 lính bị vây đầu hàng, đổi sang màu của bạn; nhưng địch chọc thủng chỗ mỏng trước thì chính bạn bị vây.\n**USP:** ROME: Total War bắt chọn từng đội, State.io bỏ chọn quân nhưng bỏ luôn trận địa; ở đây bạn nghi binh, bọc sườn, vây túi như thật mà chưa bao giờ phải chọn một đơn vị nào.\n_E: ROME: Total War → bỏ chọn quân, còn tiền tuyến · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-26/idea1.jpg"
+   },
+   {
+    "n": 2,
+    "letter": "R",
+    "title": "XOÁ RA HÌNH",
+    "genre": "Party vẽ đoán",
+    "source_game": "Gartic.io",
+    "hook": "Vẽ đoán đảo ngược: bảng không trắng mà rối tung gần 50 nét vẽ có sẵn, bạn chỉ được xoá, xoá tới khi hình cần tìm lộ ra.",
+    "caption": "**#2 · XOÁ RA HÌNH** — Party vẽ đoán\n**Nỗi đau:** Vào phòng Gartic.io với người lạ, bạn hì hục vẽ từng nét con mèo, còn người kế tiếp viết thẳng chữ đáp án lên bảng rồi ăn trọn điểm.\n**Là gì:** Vẽ đoán đảo ngược: bảng không trắng mà rối tung gần 50 nét vẽ có sẵn, bạn chỉ được xoá, xoá tới khi hình cần tìm lộ ra.\n**Cách chơi:** Cả phòng nhận cùng một mớ rối, mỗi người lướt ngón tay xoá từng nét thừa cho cái tai, bộ ria, cái đuôi lộ dần; xoá xong, ba người kia xem mớ rối của bạn vơi dần và đua đoán. Trúng lúc còn càng nhiều nét thì người xoá lẫn người đoán càng nhiều điểm, và cuối vòng mới vỡ ra một mớ rối đã thành mèo, xe đạp, ấm trà và bà ngoại.\n**USP:** Gartic.io và Gartic Phone đưa bảng trắng nên ai cũng viết chữ lên được; ở đây không ai thêm được nét nào nên hết đường gian, và người vẽ dở cũng ra hình đẹp.\n_R: Gartic.io → vẽ thêm nét thành xoá bớt nét · Fable 8/8/8/7_",
+    "scores": {
+     "pain": 8,
+     "usp": 8,
+     "wow": 8,
+     "build_now": 7
+    },
+    "image_id": null,
+    "image_url": "images/2026-12-26/idea2.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "weekday_vi": "Thứ Sáu",
   "letters": [
